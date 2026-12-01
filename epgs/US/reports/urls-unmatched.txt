@@ -20,6 +20,7 @@
 3ABNProclaimNetwork.us@SD
 3TV.us@KTVK
 90sKids.us@SD
+ABC.us@East
 ABC.us@KAAL
 ABC.us@KATC
 ABC.us@KEROTV
@@ -42,7 +43,6 @@ ABC.us@WMARTV
 ABC.us@WSBTV
 ABC.us@WSOCTV
 ABC.us@WTVQDT
-ABC.us@WTXLTV
 ABC.us@WWAY
 ABC.us@WWSB
 ABCNewsLive1.us@SD
@@ -151,7 +151,7 @@ BXCulture.us@SD
 BXInform.us@SD
 BXInspire.us@SD
 BXOmni.us@SD
-BabyFirst.us@US
+BabyFirst.us@Spanish
 BarkTV.us@SD
 BattlestarGalactica.us@SD
 BeachTVFloridaAlabama.us@SD
@@ -165,7 +165,6 @@ BetterLifeNatureChannel.us@SD
 BetterLifeTV.us@SD
 Binge.us@SD
 BizTV.us@SD
-BloombergOriginals.us@US
 BloombergTV.us@PoliticsLiveEvent
 BotflixRadioo.us@HD
 BotflixTV.us@HD
@@ -190,13 +189,13 @@ CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
 CBS.us@WCBITV
-CBS.us@WDBJ
 CBS.us@WDEFTV
 CBS.us@WFSB
 CBS.us@WHIOTV
 CBS.us@WJAXTV
 CBS.us@WKYTTV
 CBS.us@WTKR
+CBS.us@WTVRTV
 CBS.us@WVLTTV
 CBSNewsPhilly.us@SD
 CBSenespanol.us@SD
@@ -212,6 +211,7 @@ CMAPChannel18.us@SD
 CMAPChannel19.us@SD
 CMAPChannel20.us@SD
 CMCUSACountryMusicChannel.us@SD
+CNN.us@HD
 CNNenEspanol.us@SD
 COStv.us@SD
 CSIMiami.us@SD
@@ -235,7 +235,7 @@ CampSpoopy.us@SD
 CanaldelaFe.us@SD
 CanelaTV.us@SD
 CapitalCityConnectionMontgomery.us@SD
-CartoonNetwork.us@East
+CartoonNetwork.us@West
 CatholicFaithNetwork.us@SD
 CelebritySceneTV.us@SD
 CerritosTV3.us@SD
@@ -309,6 +309,7 @@ DungeonTV.us@SD
 EBSCinema.us@SD
 EBSMusika.us@SD
 ESNETV.us@SD
+ESPN.us@HD
 ESTV.us@SD
 EWTN.us@Spanish
 ElRey.us@SD
@@ -342,7 +343,6 @@ Fox.us@KSAZTV
 Fox.us@KSTU
 Fox.us@KTBC
 Fox.us@KTTV
-Fox.us@KVVUTV
 Fox.us@WAGATV
 Fox.us@WALATV
 Fox.us@WBRC
@@ -358,13 +358,13 @@ Fox.us@WTTG
 Fox.us@WTVT
 Fox.us@WTXFTV
 Fox.us@WVUEDT
+Fox.us@WXIXTV
 Fox.us@WXMI
 Fox.us@WXXVTV
 Fox.us@West
 FoxNewsInternational.us@SD
 FoxNewsRadio.us@SD
 FoxWeather.us@KTVU
-FoxWeather.us@WFLD
 FoxWeather.us@WOFL
 FreebieTV.us@SD
 FrightFlix.us@SD
@@ -404,7 +404,7 @@ HCTVGovernmentChannel.us@SD
 HCTVPublicAccessChannel.us@SD
 HKTV.us@SD
 HMIPROMZNEWS.us@SD
-HSN.us@East
+HSN.us@West
 HTV1HoustonTelevision.us@SD
 HTV2HoustonTelevision.us@SD
 HappyKids.us@SD
@@ -412,7 +412,6 @@ HarPalGeo.pk@SD
 HarmonyGospelMusicTV.us@SD
 HarvestUSA.in@SD
 HasbroLegends.us@SD
-Heartland.us@Eastern
 HighVisionTV.us@SD
 HillsboroughTV.us@SD
 HisGloryTV.us@SD
@@ -505,6 +504,7 @@ LogosTV.us@SD
 LogosTVEnglish.us@SD
 LogosTVKids.es@SD
 LoneStar.us@SD
+LostCartoonTreasures.us@SD
 LoveNatureenEspanol.us@SD
 LoveWorldUSA.ng@SD
 LucasFriends.us@SD
@@ -521,7 +521,7 @@ MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
 MNT.us@KCTV
-MNT.us@WFLD
+MNT.us@KPTV
 MNT.us@WOIO
 MRVTVChannel44.us@SD
 MRVTVChannel45.us@SD
@@ -557,7 +557,7 @@ MonroeCommunityMediaEducationChannel.us@SD
 MonroeCommunityMediaPublicAccessChannel.us@SD
 MonroeCountyTV.us@SD
 MontgomeryChannel.us@SD
-Movies.us@KPVMLD
+Movies.us@SD
 MuslimNetworkTV.us@SD
 NATTV.us@SD
 NBC.us@KJRHTV
@@ -608,7 +608,7 @@ News12PlusHudsonValley.us@HD
 News12PlusLongIsland.us@HD
 News12PlusNewJersey.us@HD
 News12PlusNewYork.us@HD
-Newsmax2.us@SD
+Newsmax2.us@KPVMLD
 NewsmaxSpanish.us@SD
 NewsoftheWorld.us@Arabic
 NewsoftheWorld.us@Spanish
@@ -616,6 +616,7 @@ NewsoftheWorld.us@USA
 Nickelodeonenespanol.us@SD
 NorCastWeather.us@HD
 Novelisima.us@SD
+OANPlus.us@KPVMLD
 OCNTV.us@SD
 Olelo49.us@SD
 Olelo53.us@SD
@@ -626,11 +627,11 @@ OnPatrolLive.us@HD
 OnTV4U.us@SD
 OntarioPublicAccessChannel.us@SD
 OrangeGovernmentAccessTV.us@SD
+OutdoorChannel.us@HD
 OvercomersTV.us@SD
 PBCTVChannel20.us@SD
 PBCTapeshTV.us@SD
 PBS.us@KETS
-PBS.us@KHET
 PBS.us@KMOSTV
 PBS.us@KQED
 PBS.us@KUONTV
@@ -711,7 +712,7 @@ RightNowTV.us@SD
 Roar.us@KCWX
 Roar.us@KOKITV
 Roar.us@SD
-Roar.us@WKEF
+Roar.us@WSBTTV
 Roar.us@WTVF
 RockyHillChannel16.us@SD
 Runtime.us@SD
@@ -733,7 +734,7 @@ SUMtvLatino.us@SD
 SamsungWildlife.us@SD
 SanskarUSA.in@SD
 SchwabNetwork.us@SD
-ScientologyNetwork.us@SD
+ScientologyNetwork.us@KSCNTV
 ScientologyNetwork.us@WFTTTV
 ScottsdaleChannel11.us@SD
 ScreenDreams.us@SD
@@ -776,10 +777,11 @@ TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
 TBS.us@West
+TCM.us@East
 TCT.us@SD
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
-TNT.us@West
+TNT.us@East
 TNTInternational.ru@SD
 TSTV.us@SD
 TUTV.us@SD
@@ -831,10 +833,11 @@ TelePam.us@SD
 TelemundoCorpusChristi.us@SD
 TemeculaTV.us@SD
 Tempe11.us@SD
+TennisChannel.us@Plus2
 TerraMaterWILD.de@English
 TeveVidaNetwork.us@SD
 TheBurbankChannel.us@SD
-TheCW.us@WWBT
+TheCW.us@KWCHDT
 TheChatShowChannel.uk@SD
 TheCityofMarina.us@SD
 TheDoctors.us@HD
@@ -851,6 +854,7 @@ Thornton8.us@SD
 TimelessTV.us@SD
 TinTV.us@SD
 TomAndJerry.do@HD
+ToonTime.us@SD
 ToonamiAftermath.us@East
 TopStoriesbyNewsy.us@SD
 Tosh0.us@SD
@@ -864,9 +868,10 @@ UniMas.us@WFUTDT
 UniMas.us@WXTVDT
 UniversalCinema.us@SD
 UniversalComedy.us@SD
+Univision.us@East
+Univision.us@KMEXDT
 Univision.us@WGBODT
 Univision.us@WLTVDT
-Univision.us@West
 VBSTV.us@SD
 VCAT.us@SD
 VSCTV.us@SD
@@ -931,4 +936,4 @@ ZoomNews.us@SD
 beINSportsUSA.us@SD
 iHolyfieldTV.us@WHPSCD
 theDoveTV.us@SD
-truTV.us@East
+truTV.us@West
