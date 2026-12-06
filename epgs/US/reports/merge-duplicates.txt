@@ -47,6 +47,8 @@ BilliardTV.us@SD	primary=grabber-epg	also_in=urls-epg
 BlackInkCrew.us@SD	primary=grabber-epg	also_in=urls-epg
 BlazeLive.us@SD	primary=grabber-epg	also_in=urls-epg
 BloombergOriginals.us@SD	primary=grabber-epg	also_in=urls-epg
+BloombergOriginals.us@US	primary=grabber-epg	also_in=urls-epg
+BloombergTV.us@LiveEvent	primary=grabber-epg	also_in=urls-epg
 BloombergTV.us@US	primary=grabber-epg	also_in=urls-epg
 BlueBloods.us@SD	primary=grabber-epg	also_in=urls-epg
 Boomerang.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -152,16 +154,15 @@ FlicksofFury.us@SD	primary=grabber-epg	also_in=urls-epg
 FoodNetwork.us@East	primary=grabber-epg	also_in=urls-epg
 ForensicFiles.us@SD	primary=grabber-epg	also_in=urls-epg
 ForeverKids.us@SD	primary=grabber-epg	also_in=urls-epg
-Fox.us@WTVT	primary=grabber-epg	also_in=urls-epg
 FoxBusinessNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxDeportes.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxNewsChannel.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxSoul.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxSports1.us@HD	primary=grabber-epg	also_in=urls-epg
 FoxSports2.us@HD	primary=grabber-epg	also_in=urls-epg
-FoxWeather.us@SD	primary=grabber-epg	also_in=urls-epg
+FoxWeather.us@WOFL	primary=grabber-epg	also_in=urls-epg
 Freeform.us@East	primary=grabber-epg	also_in=urls-epg
-FuboSportsNetwork.us@HD	primary=grabber-epg	also_in=urls-epg
+FuboSportsNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
 FunnyAF.us@SD	primary=grabber-epg	also_in=urls-epg
 Fuse.us@East	primary=grabber-epg	also_in=urls-epg
 GalxyTV.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -184,6 +185,7 @@ HSN2.us@SD	primary=grabber-epg	also_in=urls-epg
 HallmarkMoviesMore.us@SD	primary=grabber-epg	also_in=urls-epg
 HappyDays.us@SD	primary=grabber-epg	also_in=urls-epg
 HauntTV.ca@SD	primary=grabber-epg	also_in=urls-epg
+Heartland.us@Eastern	primary=grabber-epg	also_in=urls-epg
 Heartland.us@Web	primary=grabber-epg	also_in=urls-epg
 HerSphere.us@SD	primary=grabber-epg	also_in=urls-epg
 HiYAH.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -244,7 +246,7 @@ MovieSphere.us@US	primary=grabber-epg	also_in=urls-epg
 MrBeanAnimated.uk@English	primary=grabber-epg	also_in=urls-epg
 MyTimeMovieNetworkEast.us@SD	primary=grabber-epg	also_in=urls-epg
 NBATV.us@SD	primary=grabber-epg	also_in=urls-epg
-NBC.us@East	primary=grabber-epg	also_in=urls-epg
+NBC.us@KNTV	primary=grabber-epg	also_in=urls-epg
 NBCComedyVault.us@SD	primary=grabber-epg	also_in=urls-epg
 NBCNewsNOW.us@SD	primary=grabber-epg	also_in=urls-epg
 NBCSportsNOW.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -268,7 +270,7 @@ NickelodeonPlutoTV.us@SD	primary=grabber-epg	also_in=urls-epg
 Nicktoons.us@East	primary=grabber-epg	also_in=urls-epg
 NinjaKidzTV.us@SD	primary=grabber-epg	also_in=urls-epg
 Nosey.us@US	primary=grabber-epg	also_in=urls-epg
-OANPlus.us@KPVMLD	primary=grabber-epg	also_in=urls-epg
+OANPlus.us@SD	primary=grabber-epg	also_in=urls-epg
 OWN.us@East	primary=grabber-epg	also_in=urls-epg
 OneAmericaNewsNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
 OnePiece.us@US	primary=grabber-epg	also_in=urls-epg
@@ -277,7 +279,7 @@ OuterSphere.us@SD	primary=grabber-epg	also_in=urls-epg
 OutsideTV.us@SD	primary=grabber-epg	also_in=urls-epg
 Overtime.us@SD	primary=grabber-epg	also_in=urls-epg
 PBRRidePass.us@SD	primary=grabber-epg	also_in=urls-epg
-PBS.us@WNJT	primary=grabber-epg	also_in=urls-epg
+PBS.us@East	primary=grabber-epg	also_in=urls-epg
 PBSAntiquesRoadshow.us@SD	primary=grabber-epg	also_in=urls-epg
 PBSKids.us@SD	primary=grabber-epg	also_in=urls-epg
 PBSNature.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -365,7 +367,7 @@ Survivor.us@SD	primary=grabber-epg	also_in=urls-epg
 SwerveSports.us@SD	primary=grabber-epg	also_in=urls-epg
 TBN.us@East	primary=grabber-epg	also_in=urls-epg
 TBS.us@East	primary=grabber-epg	also_in=urls-epg
-TCM.us@West	primary=grabber-epg	also_in=urls-epg
+TCM.us@East	primary=grabber-epg	also_in=urls-epg
 TED.us@SD	primary=grabber-epg	also_in=urls-epg
 TGJunior.us@SD	primary=grabber-epg	also_in=urls-epg
 TMZ.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -388,7 +390,7 @@ TheAmazingRace.us@SD	primary=grabber-epg	also_in=urls-epg
 TheAndyGriffithShow.us@SD	primary=grabber-epg	also_in=urls-epg
 TheAsylum.us@US	primary=grabber-epg	also_in=urls-epg
 TheBobRossChannel.us@SD	primary=grabber-epg	also_in=urls-epg
-TheCW.us@KWCHDT	primary=grabber-epg	also_in=urls-epg
+TheCW.us@WWBT	primary=grabber-epg	also_in=urls-epg
 TheCarolBurnettShow.us@SD	primary=grabber-epg	also_in=urls-epg
 TheChallenge.us@SD	primary=grabber-epg	also_in=urls-epg
 TheConners.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -418,10 +420,11 @@ TrueCrimeNow.us@SD	primary=grabber-epg	also_in=urls-epg
 TrueHistory.us@SD	primary=grabber-epg	also_in=urls-epg
 USANetwork.us@East	primary=grabber-epg	also_in=urls-epg
 Unbeaten.us@SD	primary=grabber-epg	also_in=urls-epg
+UniMas.us@KUVNDT	primary=grabber-epg	also_in=urls-epg
 Unidentified.us@SD	primary=grabber-epg	also_in=urls-epg
 UniversalCrime.us@East	primary=grabber-epg	also_in=urls-epg
 Univision.us@East	primary=grabber-epg	also_in=urls-epg
-Univision.us@West	primary=grabber-epg	also_in=urls-epg
+Univision.us@WLTVDT	primary=grabber-epg	also_in=urls-epg
 UnivisionTlnovelas.us@SD	primary=grabber-epg	also_in=urls-epg
 UnsolvedMysteries.us@US	primary=grabber-epg	also_in=urls-epg
 VH1.us@East	primary=grabber-epg	also_in=urls-epg
@@ -456,4 +459,3 @@ beINSPORTSXTRAenEspanol.us@SD	primary=grabber-epg	also_in=urls-epg
 bonappetit.us@SD	primary=grabber-epg	also_in=urls-epg
 iCarly.us@SD	primary=grabber-epg	also_in=urls-epg
 truTV.us@East	primary=grabber-epg	also_in=urls-epg
-truTV.us@West	primary=grabber-epg	also_in=urls-epg
