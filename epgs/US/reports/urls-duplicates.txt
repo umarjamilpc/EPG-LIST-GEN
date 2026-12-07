@@ -26,6 +26,7 @@ BeverlyHills90210.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BilliardTV.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BlackInkCrew.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BlazeLive.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+BloombergOriginals.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BlueBloods.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Boomerang.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BounceXL.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -52,7 +53,6 @@ CNN.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CNNHeadlines.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CNNOriginals.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CSI.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-CartoonNetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CineAdrenalina.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CinePremiere.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CineTerror.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -98,11 +98,10 @@ FlicksofFury.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoodNetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 ForensicFiles.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 ForeverKids.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-Fox.us@WJBK	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+Fox.us@WITI	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxNewsChannel.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxSports1.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxSports2.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-FoxWeather.us@WOFL	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Freeform.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FunnyAF.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Fuse.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -120,7 +119,7 @@ HLN.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 HSN.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 HappyDays.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 HauntTV.ca@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-Heartland.us@Web	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+Heartland.us@Eastern	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 HerSphere.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 History.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 HistoryHit.uk@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -244,7 +243,7 @@ Tastemade.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TeenMom.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TeenNick.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TelemundoAlDia.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-TennisChannel.us@Plus2	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+TennisChannel.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TheAddamsFamily.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TheAmazingRace.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TheAndyGriffithShow.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -270,6 +269,7 @@ TrueCrimeNow.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 USANetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Unidentified.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 UniversalCrime.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+Univision.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 UnsolvedMysteries.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 VH1.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 VICETV.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -283,4 +283,3 @@ WillowSports.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 WipeoutXtra.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 WorldPokerTour.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 beINSPORTSXTRA.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-truTV.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
