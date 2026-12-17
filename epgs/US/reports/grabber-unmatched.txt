@@ -31,15 +31,14 @@ ABC.us@KITV
 ABC.us@KIVITV
 ABC.us@KMGHTV
 ABC.us@KRGVTV
-ABC.us@KSTPTV
 ABC.us@KTRKTV
-ABC.us@KXXV
 ABC.us@WBAYTV
 ABC.us@WBRZTV
 ABC.us@WCPOTV
 ABC.us@WDIODT
 ABC.us@WEWSTV
 ABC.us@WFTV
+ABC.us@WMARTV
 ABC.us@WSBTV
 ABC.us@WSOCTV
 ABC.us@WTVQDT
@@ -190,8 +189,7 @@ BigBrother.us@SD
 Binge.us@SD
 BizTV.us@SD
 BlackFamilySitcoms.us@SD
-BloombergOriginals.us@US
-BloombergTV.us@LiveEvent
+BloombergTV.us@PoliticsLiveEvent
 Bonanza.us@SD
 BotflixKids.us@HD
 BotflixNewsNetwork.us@HD
@@ -212,9 +210,9 @@ CBS.us@KMTVTV
 CBS.us@KOLDTV
 CBS.us@KPAXTV
 CBS.us@KRTV
+CBS.us@KTVQ
 CBS.us@KWTVDT
 CBS.us@KZTV
-CBS.us@WANF
 CBS.us@WCBITV
 CBS.us@WDBJ
 CBS.us@WDEFTV
@@ -263,6 +261,7 @@ CanaldelaFe.us@SD
 CanelaTV.us@SD
 CapitalCityConnectionMontgomery.us@SD
 CarChase.us@SD
+CartoonNetwork.us@East
 CartoonNetwork.us@HDEast
 CatholicFaithNetwork.us@SD
 CatholicTV.us@SD
@@ -335,7 +334,7 @@ DuckHuntingTV.us@SD
 Dynasty.us@SD
 EBSCinema.us@SD
 EBSMusika.us@SD
-ESPN.us@HD
+ESPN.us@SD
 EWTN.us@Spanish
 ElRey.us@SD
 ElbesharaGTV.us@SD
@@ -361,9 +360,10 @@ FierroaFondoTV.us@SD
 FilAmTVNetwork.us@HD
 FlowersTVUSA.us@SD
 Fox.us@KBSI
+Fox.us@KCPQ
 Fox.us@KDFW
-Fox.us@KMSPTV
 Fox.us@KRIV
+Fox.us@KSAZTV
 Fox.us@KSTU
 Fox.us@KTBC
 Fox.us@KTTV
@@ -395,7 +395,7 @@ FoxWeather.us@WOFL
 FreeSpeechTV.us@SD
 FreeStuff.us@SD
 FreebieTV.us@SD
-FuboSportsNetwork.us@HD
+FuboSportsNetwork.us@SD
 FunRoads.us@SD
 G10TV.us@SD
 GCNAmerica.us@SD
@@ -610,6 +610,7 @@ NBC.us@KSBY
 NBC.us@KSHBTV
 NBC.us@KTVHDT
 NBC.us@KXASTV
+NBC.us@WBTSCD
 NBC.us@WGBATV
 NBC.us@WHECTV
 NBC.us@WJAR
@@ -619,7 +620,6 @@ NBC.us@WMCTV
 NBC.us@WMGTTV
 NBC.us@WNYT
 NBC.us@WPTVTV
-NBC.us@WPXI
 NBC.us@WSMVTV
 NBC.us@WTMJTV
 NBC.us@WTVJ
@@ -661,7 +661,7 @@ NewsoftheWorld.us@Spanish
 NewsoftheWorld.us@USA
 Nickelodeonenespanol.us@SD
 NorCastWeather.us@HD
-OANPlus.us@KPVMLD
+OANPlus.us@SD
 OCNTV.us@SD
 Olelo49.us@SD
 Olelo53.us@SD
@@ -833,7 +833,7 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TBS.us@East
+TBS.us@West
 TCM.us@West
 TCT.us@SD
 TLN.ca@KQSL
@@ -905,11 +905,11 @@ UCTV.us@SD
 UncionTV.us@SD
 UniMas.us@KFTRDT
 UniMas.us@KUVNDT
-UniMas.us@Mountain
+UniMas.us@WFUTDT
 UniMas.us@WXTVDT
-Univision.us@East
 Univision.us@WGBODT
 Univision.us@WLTVDT
+Univision.us@West
 VBSTV.us@SD
 VCAT.us@SD
 VH010.us@HD
@@ -951,7 +951,7 @@ WhitePlainsCommunityMedia.us@SD
 WillametteFallsMediaCenter.us@SD
 Willow.us@SD
 WindowTV.us@SD
-WorldChannel.us@WGTV
+WorldChannel.us@SD
 WorldHarvestTV.us@SD
 YTATV.us@SD
 YouDotGov.us@SD
