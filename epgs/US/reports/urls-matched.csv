@@ -13,7 +13,7 @@ ACCDigitalNetwork.us@SD,ACCDigitalNetwork.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 AccuWeatherNOW.us@SD,AccuWeatherNOW.us@SD,guide.xml.gz,
 AceTV.us@KCKSLD,ACEtv.us,epg-xdbezrvvbu.xml.gz,
 ACLCornholeTV.us@SD,ACLCornholeTV.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-AdultSwim.us@East,AdultSwim.ca,epg-xdbezrvvbu.xml.gz,
+AdultSwim.us@West,AdultSwim.ca,epg-xdbezrvvbu.xml.gz,
 ALLBLKGems.us@SD,ALLBLKGems.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 AllRealitybyWEtv.us@SD,AllRealitybyWEtv.us@SD,guide.xml.gz,
 AllWeddingsWEtv.us@SD,AllWeddingsWEtv.us@SD,guide.xml.gz,
@@ -34,7 +34,7 @@ Armenia1.am@America,Armenia1.fr,epg-xdbezrvvbu.xml.gz,
 AsianCrush.us@SD,AsianCrush.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 AtHomewithFamilyHandyman.us@SD,AtHomewithFamilyHandyman.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 AWE.us@SD,AWE.us,epg-xdbezrvvbu.xml.gz,
-AWEPlus.us@SD,AWEPlus.us,epg-xdbezrvvbu.xml.gz,
+AWEPlus.us@KPVMLD,AWEPlus.us,epg-xdbezrvvbu.xml.gz,
 AXSTV.us@SD,AXSTV.us,epg-xdbezrvvbu.xml.gz,
 BabyFirst.us@US,BabyFirst.us,epg-xdbezrvvbu.xml.gz,
 BabySharkTV.us@SD,BabySharkTV.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -66,7 +66,7 @@ BlackFamilySitcoms.us@SD,BlackFamilySitcoms.pluto,epg-xdbezrvvbu.xml.gz,
 BlackInkCrew.us@SD,BlackInkCrew.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 BlazeLive.us@SD,BlazeLive.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 BloombergOriginals.us@SD,BloombergOriginals.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-BloombergTV.us@US,BloombergTV.us@US,guide.xml.gz,
+BloombergTV.us@PoliticsLiveEvent,BloombergTV.us@US,guide.xml.gz,
 BlueBloods.us@SD,BlueBloods.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 Bonanza.us@SD,Bonanza.pluto,epg-xdbezrvvbu.xml.gz,
 bonappetit.us@SD,BonAppetit.us,epg-xdbezrvvbu.xml.gz,
@@ -82,7 +82,7 @@ CarsTV.us@SD,CarsTV.us,epg-xdbezrvvbu.xml.gz,
 CartoonNetwork.us@East,CartoonNetwork.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 CatholicTV.us@SD,CatholicTV.us,epg-xdbezrvvbu.xml.gz,
 CBNNews.us@SD,CBNNews.us,epg-xdbezrvvbu.xml.gz,
-CBS.us@KPAXTV,CBS.us@East,guide.xml.gz,
+CBS.us@WTVRTV,CBS.us@East,guide.xml.gz,
 CBSNews247.us@SD,CBSNews247.us@SD,guide.xml.gz,
 CBSNewsBaltimore.us@SD,CBSNewsBaltimore.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 CBSNewsBayArea.us@SD,CBSNewsBayArea.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -125,7 +125,8 @@ ClassicTVFamilies.us@US,ClassicTVFamilies.us@US,guide.xml.gz,
 CMT.us@East,CMT.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 CMTEqualPlay.us@SD,CMTEqualPlay.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 CMTV.us@SD,CMTV.ca,epg-xdbezrvvbu.xml.gz,
-CNN.us@SD,CNN.au,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+CNN.us@HD,CNN.au,epg-xdbezrvvbu.xml.gz,
+CNN.us@SD,CNN.us@SD,guide.xml.gz,
 CNNHeadlines.us@SD,CNNHEADLINES.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 CNNOriginals.us@SD,CNNOriginals.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ComedyCentral.us@East,ComedyCentral.de,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -171,15 +172,14 @@ EbonyTVbyLionsgate.us@SD,EbonyTVbyLionsgate.us,epg-xdbezrvvbu.xml.gz,guide.xml.g
 EKeepingUp.us@SD,EKeepingUp.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ElectricNow.us@SD,ElectricNow.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 EntertainmentTonight.us@SD,EntertainmentTonight.us@SD,guide.xml.gz,
-ESPN.us@HD,ESPN.au,epg-xdbezrvvbu.xml.gz,
-ESPN.us@SD,ESPN.us@SD,guide.xml.gz,
+ESPN.us@HD,ESPN.au,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ESPN2.us@HD,ESPN2.au,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ESPNDeportes.us@HD,ESPNDeportes.us,epg-xdbezrvvbu.xml.gz,
 ESPNU.us@HD,ESPNU.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 EstrellaGames.us@SD,EstrellaGames.us@SD,guide.xml.gz,
 EstrellaNews.us@SD,EstrellaNews.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 EstrellaTV.us@SD,EstrellaTV.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-EWTN.us@English,EWTN.ca,epg-xdbezrvvbu.xml.gz,
+EWTN.us@Spanish,EWTN.ca,epg-xdbezrvvbu.xml.gz,
 F1Channel.ie@US,F1Channel.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 FailArmy.us@US,FailArmy.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 FamilyTies.us@SD,FamilyTies.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -201,7 +201,8 @@ FoxNewsChannel.us@SD,FoxNewsChannel.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 FoxSoul.us@SD,FOXSOUL.us,epg-xdbezrvvbu.xml.gz,
 FoxSports1.us@HD,FoxSports1.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 FoxSports2.us@HD,FoxSports2.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-FoxWeather.us@WFLD,FOXWeather.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+FoxWeather.us@KTVU,FOXWeather.us,epg-xdbezrvvbu.xml.gz,
+FoxWeather.us@SD,FoxWeather.us@SD,guide.xml.gz,
 Freeform.us@East,Freeform.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 FreeSpeechTV.us@SD,FreeSpeechTV.us,epg-xdbezrvvbu.xml.gz,
 FTFSports.us@SD,FTFSports.us,epg-xdbezrvvbu.xml.gz,
@@ -233,7 +234,8 @@ HauntTV.ca@SD,HauntTV.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HBCUGOSports.us@SD,HBCUGOSports.us@SD,guide.xml.gz,
 HBO.us@East,HBO.nz,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HBOHits.us@East,HBOHits.us,epg-xdbezrvvbu.xml.gz,
-Heartland.us@Web,Heartland.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+Heartland.us@Eastern,Heartland.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+Heartland.us@Web,Heartland.us@Web,guide.xml.gz,
 HerSphere.us@SD,HerSphere.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HGTV.us@East,HGTV.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 History.us@East,History.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -243,7 +245,7 @@ HLN.us@SD,HLN.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 Homeful.ca@US,HOMEFUL.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HomeMadeNation.us@SD,HomeMadeNation.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HotBench.us@SD,HotBench.pluto,epg-xdbezrvvbu.xml.gz,
-HSN.us@East,HSN.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+HSN.us@West,HSN.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 HSN2.us@SD,HSN2.us,epg-xdbezrvvbu.xml.gz,
 Hungry.us@SD,Hungry.us@SD,guide.xml.gz,
 iCarly.us@SD,iCarly.us@East,guide.xml.gz,
@@ -303,7 +305,7 @@ MNT.us@WOIO,MNT.us@East,guide.xml.gz,
 MoreTrueCrime.us@SD,MoreTrueCrime.pluto,epg-xdbezrvvbu.xml.gz,
 MoreTVDrama.us@SD,MoreTVDrama.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 MoreTVSitcoms.us@SD,MoreTVSitcoms.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-Movies.us@KPVMLD,Movies.paramount+,epg-xdbezrvvbu.xml.gz,
+Movies.us@SD,Movies.paramount+,epg-xdbezrvvbu.xml.gz,
 MovieSphere.us@US,MovieSphere.au,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 MovieSphereGold.us@WFXT,MovieSphereGold.us,epg-xdbezrvvbu.xml.gz,
 MrBeanAnimated.uk@English,MrBeanAnimated.uk@English,guide.xml.gz,
@@ -323,7 +325,7 @@ Naruto.us@US,Naruto.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 NashBridges.us@SD,NashBridges.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 NationalGeographic.us@East,NationalGeographic.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 NBATV.us@SD,NBATV.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-NBC.us@WMAQTV,NBC.us@East,guide.xml.gz,
+NBC.us@East,NBC.us@East,guide.xml.gz,
 NBCComedyVault.us@SD,NBCComedyVault.us@SD,guide.xml.gz,
 NBCNewsNOW.us@SD,NBCNEWSNOW.peacocktv,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 NBCSportsNOW.us@SD,NBCSportsNOW.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -334,7 +336,8 @@ News12Brooklyn.us@SD,News12Brooklyn.us,epg-xdbezrvvbu.xml.gz,
 News12HudsonValley.us@SD,News12HudsonValley.us,epg-xdbezrvvbu.xml.gz,
 News12NewYork.us@SD,News12NewYork.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 News12Westchester.us@SD,News12Westchester.us,epg-xdbezrvvbu.xml.gz,
-Newsmax2.us@SD,Newsmax2.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+Newsmax2.us@KPVMLD,Newsmax2.us,epg-xdbezrvvbu.xml.gz,
+Newsmax2.us@SD,Newsmax2.us@SD,guide.xml.gz,
 NewsmaxTV.us@SD,NewsmaxTV.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 Newsy.us@SD,Newsy.us@SD,guide.xml.gz,
 NFLChannel.us@SD,NFLChannel.peacocktv,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -348,7 +351,8 @@ NinjaKidzTV.us@SD,NinjaKidzTV.us@SD,guide.xml.gz,
 Nosey.us@US,Nosey.peacocktv,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 NOST.us@SD,NOST.us,epg-xdbezrvvbu.xml.gz,
 NRBTV.us@SD,NRBTV.us,epg-xdbezrvvbu.xml.gz,
-OANPlus.us@KPVMLD,OANPlus.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+OANPlus.us@KPVMLD,OANPlus.us,epg-xdbezrvvbu.xml.gz,
+OANPlus.us@SD,OANPlus.us@SD,guide.xml.gz,
 OneAmericaNewsNetwork.us@SD,OneAmericaNewsNetwork.us,epg-xdbezrvvbu.xml.gz,
 OnePiece.us@US,OnePiece.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 OutdoorAmerica.us@SD,OutdoorAmerica.us,epg-xdbezrvvbu.xml.gz,
@@ -363,8 +367,7 @@ ParamountMovieChannel.us@SD,ParamountMovieChannel.pluto,epg-xdbezrvvbu.xml.gz,gu
 ParamountNetwork.us@East,ParamountNetwork.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ParamountPlusPicks.us@SD,ParamountPlusPicks.us@SD,guide.xml.gz,
 PBRRidePass.us@SD,PBRRidePass.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-PBS.us@East,PBS.us@East,guide.xml.gz,
-PBS.us@KVIE,PBS.pr,epg-xdbezrvvbu.xml.gz,
+PBS.us@KUONTV,PBS.pr,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 PBSAntiquesRoadshow.us@SD,PBSAntiquesRoadshow.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 PBSKids.us@SD,PBSKids.pr,epg-xdbezrvvbu.xml.gz,
 PBSNature.us@SD,PBSNature.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -439,7 +442,7 @@ RevryNews.us@SD,RevryNews.us,epg-xdbezrvvbu.xml.gz,
 RFDTV.us@SD,RFDTV.us,epg-xdbezrvvbu.xml.gz,
 Ridiculousness.us@SD,Ridiculousness.pluto,epg-xdbezrvvbu.xml.gz,
 RiffTrax.us@US,RiffTrax.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-Roar.us@WTVF,Roar.us,epg-xdbezrvvbu.xml.gz,
+Roar.us@SD,Roar.us,epg-xdbezrvvbu.xml.gz,
 RTRPlaneta.ru@US,RTRPlaneta.de,epg-xdbezrvvbu.xml.gz,
 RuntimeEspanol.us@SD,RuntimeEspanol.us@SD,guide.xml.gz,
 RVTV.us@HD,RVTV.us,epg-xdbezrvvbu.xml.gz,
@@ -447,7 +450,7 @@ RyanandFriends.us@SD,RyanAndFriends.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 SalemNewsChannel.us@SD,SalemNewsChannel.pluto,epg-xdbezrvvbu.xml.gz,
 SBNTV.us@SD,SBNtv.us,epg-xdbezrvvbu.xml.gz,
 ScaresbyShudder.us@SD,ScaresbyShudder.us,epg-xdbezrvvbu.xml.gz,
-ScientologyNetwork.us@WFTTTV,ScientologyNetwork.us,epg-xdbezrvvbu.xml.gz,
+ScientologyNetwork.us@SD,ScientologyNetwork.us,epg-xdbezrvvbu.xml.gz,
 ScrippsNews.us@SD,ScrippsNews.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 SECNetwork.us@SD,SECNetwork.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ShopLC.us@SD,ShopLC.us,epg-xdbezrvvbu.xml.gz,
@@ -477,10 +480,8 @@ SYFY.us@East,Syfy.fr,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 Tastemade.us@US,Tastemade.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 TastemadeTravel.us@SD,TastemadeTravel.us,epg-xdbezrvvbu.xml.gz,
 TBN.us@East,TBN.uk,epg-xdbezrvvbu.xml.gz,
-TBS.us@East,TBS.us@East,guide.xml.gz,
-TBS.us@West,TBS.us,epg-xdbezrvvbu.xml.gz,
-TCM.us@East,TCM.us@East,guide.xml.gz,
-TCM.us@West,TCM.ca,epg-xdbezrvvbu.xml.gz,
+TBS.us@East,TBS.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+TCM.us@East,TCM.ca,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 TED.us@SD,TED.us,epg-xdbezrvvbu.xml.gz,
 TeenMom.us@SD,TeenMom.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 TeenNick.us@East,TeenNick.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -523,7 +524,8 @@ ThreesCompany.us@SD,ThreesCompany.us@SD,guide.xml.gz,
 TinyHouseNation.us@SD,TinyHouseNation.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 TLN.ca@KQSL,TLN.ca,epg-xdbezrvvbu.xml.gz,
 TMZ.us@SD,TMZ.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-TNT.us@East,TNT.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
+TNT.us@East,TNT.us@East,guide.xml.gz,
+TNT.us@West,TNT.us,epg-xdbezrvvbu.xml.gz,
 TODAYAllDay.us@SD,TODAYAllDay.peacocktv,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 ToonamiAftermath.us@West,ToonamiAftermath.us,epg-xdbezrvvbu.xml.gz,
 ToonGoggles.us@SD,ToonGoggles.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
@@ -540,7 +542,7 @@ TVLandSitcoms.us@SD,TVLandSitcoms.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 TVQuisqueya.us@SD,TVQuisqueya.us,epg-xdbezrvvbu.xml.gz,
 Unbeaten.us@SD,Unbeaten.us@SD,guide.xml.gz,
 Unidentified.us@SD,Unidentified.us,epg-xdbezrvvbu.xml.gz,guide.xml.gz
-UniMas.us@Mountain,UniMas.us,epg-xdbezrvvbu.xml.gz,
+UniMas.us@WFUTDT,UniMas.us,epg-xdbezrvvbu.xml.gz,
 UniversalCrime.us@East,UniversalCrime.pluto,epg-xdbezrvvbu.xml.gz,guide.xml.gz
 Univision.us@East,Univision.us@East,guide.xml.gz,
 Univision.us@KMEXDT,Univision.ca,epg-xdbezrvvbu.xml.gz,
