@@ -19,6 +19,7 @@
 3TV.us@KTVK
 60DaysInbyAE.us@SD
 90sKids.us@SD
+ABC.us@East
 ABC.us@KAAL
 ABC.us@KATC
 ABC.us@KEROTV
@@ -27,6 +28,7 @@ ABC.us@KGUNTV
 ABC.us@KITV
 ABC.us@KIVITV
 ABC.us@KMGHTV
+ABC.us@KRGVTV
 ABC.us@KSTPTV
 ABC.us@KTRKTV
 ABC.us@KXXV
@@ -37,7 +39,6 @@ ABC.us@WDIODT
 ABC.us@WEWSTV
 ABC.us@WFTV
 ABC.us@WMARTV
-ABC.us@WSBTV
 ABC.us@WSOCTV
 ABC.us@WTVQDT
 ABC.us@WTXLTV
@@ -90,7 +91,7 @@ AccessTuolumne.us@SD
 AccessVisionChannel16.us@SD
 AccessVisionChannel17.us@SD
 AceTV.us@KCKSLD
-AdultSwim.us@East
+AdultSwim.us@West
 AdultSwimAquaTeenHungerForce.us@SD
 AdultSwimBlackJesus.us@SD
 AdultSwimChannel5.us@SD
@@ -172,7 +173,6 @@ BetterLifeTV.us@SD
 Binge.us@SD
 BizTV.us@SD
 BloombergTV.us@LiveEvent
-BloombergTV.us@PoliticsLiveEvent
 BotflixKids.us@HD
 BotflixNewsNetwork.us@HD
 BotflixRadioo.us@HD
@@ -189,6 +189,7 @@ CBS.us@KIROTV
 CBS.us@KMOV
 CBS.us@KMTVTV
 CBS.us@KOLDTV
+CBS.us@KPAXTV
 CBS.us@KRTV
 CBS.us@KTVQ
 CBS.us@KWTVDT
@@ -199,7 +200,6 @@ CBS.us@WDBJ
 CBS.us@WDEFTV
 CBS.us@WFSB
 CBS.us@WHIOTV
-CBS.us@WJAXTV
 CBS.us@WKYTTV
 CBS.us@WTKR
 CBS.us@WTVRTV
@@ -217,6 +217,7 @@ CMAPChannel18.us@SD
 CMAPChannel19.us@SD
 CMAPChannel20.us@SD
 CMCUSACountryMusicChannel.us@SD
+CNN.us@HD
 COStv.us@SD
 CSIMiami.us@SD
 CSIMiamienespanol.us@SD
@@ -300,7 +301,7 @@ DuckHuntingTV.us@SD
 EBSCinema.us@SD
 EBSMusika.us@SD
 ESPN.us@SD
-EWTN.us@Spanish
+EWTN.us@English
 ElRey.us@SD
 ElbesharaGTV.us@SD
 ElevationChurchNetwork.us@HD
@@ -325,15 +326,14 @@ FlowersTVUSA.us@SD
 Fox.us@KBSI
 Fox.us@KCPQ
 Fox.us@KDFW
-Fox.us@KMSPTV
 Fox.us@KRIV
 Fox.us@KSAZTV
 Fox.us@KSTU
 Fox.us@KTBC
-Fox.us@KTTV
 Fox.us@KVVUTV
 Fox.us@WAGATV
 Fox.us@WALATV
+Fox.us@WBRC
 Fox.us@WDRB
 Fox.us@WFTXTV
 Fox.us@WFXT
@@ -349,9 +349,11 @@ Fox.us@WVUEDT
 Fox.us@WXIXTV
 Fox.us@WXMI
 Fox.us@WXXVTV
+Fox.us@West
 FoxNewsRadio.us@SD
-FoxWeather.us@KTVU
+FoxWeather.us@SD
 FoxWeather.us@WFLD
+FoxWeather.us@WOFL
 FreeStuff.us@SD
 FreebieTV.us@SD
 FuboSportsNetwork.us@HD
@@ -388,7 +390,6 @@ HCTVGovernmentChannel.us@SD
 HCTVPublicAccessChannel.us@SD
 HKTV.us@SD
 HMIPROMZNEWS.us@SD
-HSN.us@East
 HTV1HoustonTelevision.us@SD
 HTV2HoustonTelevision.us@SD
 HappyKids.us@SD
@@ -494,7 +495,6 @@ MCN6MainChannel.us@SD
 MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
-MNT.us@KCTV
 MNT.us@KPTV
 MNT.us@WFLD
 MRVTVChannel44.us@SD
@@ -531,11 +531,12 @@ MonroeCommunityMediaEducationChannel.us@SD
 MonroeCommunityMediaPublicAccessChannel.us@SD
 MonroeCountyTV.us@SD
 MontgomeryChannel.us@SD
-Movies.us@KPVMLD
+Movies.us@SD
 MuslimNetworkTV.us@SD
 NATTV.us@SD
 NBC.us@KJRHTV
 NBC.us@KNTV
+NBC.us@KOAATV
 NBC.us@KRISTV
 NBC.us@KSBY
 NBC.us@KSHBTV
@@ -579,7 +580,7 @@ News12PlusHudsonValley.us@HD
 News12PlusLongIsland.us@HD
 News12PlusNewJersey.us@HD
 News12PlusNewYork.us@HD
-Newsmax2.us@SD
+Newsmax2.us@KPVMLD
 NewsmaxSpanish.us@SD
 NewsoftheWorld.us@Arabic
 NewsoftheWorld.us@Spanish
@@ -599,11 +600,10 @@ OrangeGovernmentAccessTV.us@SD
 OvercomersTV.us@SD
 PBCTVChannel20.us@SD
 PBCTapeshTV.us@SD
-PBS.us@East
 PBS.us@KCET
 PBS.us@KETS
-PBS.us@KHET
 PBS.us@KMOSTV
+PBS.us@KQED
 PBS.us@KUONTV
 PBS.us@KVIE
 PBS.us@WEDQ
@@ -669,7 +669,7 @@ RadioTeleSentinel.us@SD
 RadioTeleWisdom.us@SD
 RadioyTelevisionMarti.us@SD
 RaheNejatTV.us@SD
-RealAmericasVoice.us@KPVMLD
+RealAmericasVoice.us@SD
 RealLifeNetwork.us@HD
 RedADvenirTV.bo@KSCE
 RedApple21.us@SD
@@ -679,7 +679,7 @@ RevryQueer.us@SD
 RightNowTV.us@SD
 Roar.us@KCWX
 Roar.us@KOKITV
-Roar.us@SD
+Roar.us@WTVF
 RockyHillChannel16.us@SD
 SCCurrents.us@SD
 SCVTV.us@SD
@@ -730,17 +730,14 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TBS.us@East
-TCM.us@East
 TCT.us@SD
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
-TNT.us@West
 TNTInternational.ru@SD
 TSTV.us@SD
 TUTV.us@SD
 TV4.us@SD
-TVEInternacionalAmerica.es@HD
+TVEInternacionalAmerica.es@SD
 TVHispanic.us@SD
 TVPanou.ht@SD
 TVSAGovernmentChannel.us@SD
@@ -784,7 +781,7 @@ TimelessTV.us@SD
 TinTV.us@SD
 TomAndJerry.do@HD
 ToonTime.us@SD
-ToonamiAftermath.us@East
+ToonamiAftermath.us@West
 TopStoriesbyNewsy.us@SD
 TurismoHD.do@HD
 TyCSportsUSA.ar@SD
@@ -795,7 +792,9 @@ UniMas.us@Mountain
 UniMas.us@WFUTDT
 UniMas.us@WXTVDT
 Univision.us@KMEXDT
+Univision.us@WGBODT
 Univision.us@WLTVDT
+Univision.us@West
 VBSTV.us@SD
 VCAT.us@SD
 VH010.us@HD
@@ -835,7 +834,7 @@ WhitePlainsCommunityMedia.us@SD
 WillametteFallsMediaCenter.us@SD
 WindowTV.us@SD
 WorldChannel.us@KOCETV
-WorldChannel.us@SD
+WorldChannel.us@WGTV
 WorldHarvestTV.us@SD
 YTATV.us@SD
 YouDotGov.us@SD
