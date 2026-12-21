@@ -1,6 +1,6 @@
 kind=grabber
-matched_channels=582
-unmatched_channels=973
+matched_channels=586
+unmatched_channels=970
 duplicate_channels=0
-channel_nodes=582
-programmes=26480
+channel_nodes=586
+programmes=29669
