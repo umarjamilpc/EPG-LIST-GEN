@@ -19,11 +19,11 @@
 3TV.us@KTVK
 60DaysInbyAE.us@SD
 90sKids.us@SD
-ABC.us@East
 ABC.us@KAAL
 ABC.us@KATC
 ABC.us@KEROTV
 ABC.us@KGTV
+ABC.us@KGUNTV
 ABC.us@KITV
 ABC.us@KIVITV
 ABC.us@KMGHTV
@@ -31,7 +31,6 @@ ABC.us@KRGVTV
 ABC.us@KSTPTV
 ABC.us@KTRKTV
 ABC.us@KXXV
-ABC.us@WBAYTV
 ABC.us@WBRZTV
 ABC.us@WCPOTV
 ABC.us@WDIODT
@@ -90,7 +89,7 @@ AccessSacramentoChannel17.us@SD
 AccessTuolumne.us@SD
 AccessVisionChannel16.us@SD
 AccessVisionChannel17.us@SD
-AceTV.us@SD
+AceTV.us@KCKSLD
 AdultSwim.us@West
 AdultSwimAquaTeenHungerForce.us@SD
 AdultSwimBlackJesus.us@SD
@@ -171,8 +170,7 @@ BetterLifeNatureChannel.us@SD
 BetterLifeTV.us@SD
 Binge.us@SD
 BizTV.us@SD
-BloombergTV.us@PoliticsLiveEvent
-BloombergTV.us@US
+BloombergTV.us@LiveEvent
 BotflixKids.us@HD
 BotflixNewsNetwork.us@HD
 BotflixRadioo.us@HD
@@ -188,9 +186,9 @@ CBS.us@KBZK
 CBS.us@KIROTV
 CBS.us@KMOV
 CBS.us@KMTVTV
-CBS.us@KOLDTV
 CBS.us@KPAXTV
 CBS.us@KRTV
+CBS.us@KTVQ
 CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
@@ -239,7 +237,6 @@ CameraSmileTV.us@SD
 CanaldelaFe.us@SD
 CanelaTV.us@SD
 CapitalCityConnectionMontgomery.us@SD
-CartoonNetwork.us@East
 CatholicFaithNetwork.us@SD
 CelebritySceneTV.us@SD
 CerritosTV3.us@SD
@@ -283,7 +280,7 @@ DCCMakingtheTeam.us@SD
 DCCouncilHearingRoom120.us@SD
 DKN.us@SD
 DareToDreamNetwork.us@SD
-DaystarTV.us@WSLFLD
+DaystarTV.us@SD
 DePeliculaUS.us@SD
 DegaTV.us@SD
 Denver8TV.us@SD
@@ -301,6 +298,7 @@ DrGeneScott.us@SD
 DuckHuntingTV.us@SD
 EBSCinema.us@SD
 EBSMusika.us@SD
+ESPN.us@HD
 ESPN2.us@SD
 ESPNU.us@HD
 EWTN.us@Spanish
@@ -343,6 +341,7 @@ Fox.us@WFTXTV
 Fox.us@WFXT
 Fox.us@WHBQTV
 Fox.us@WHNS
+Fox.us@WITI
 Fox.us@WJBK
 Fox.us@WNYW
 Fox.us@WTTG
@@ -351,14 +350,13 @@ Fox.us@WTXFTV
 Fox.us@WVUEDT
 Fox.us@WXIXTV
 Fox.us@WXMI
-Fox.us@WXXVTV
-Fox.us@West
 FoxNewsRadio.us@SD
 FoxWeather.us@SD
 FoxWeather.us@WFLD
 FoxWeather.us@WOFL
 FreeStuff.us@SD
 FreebieTV.us@SD
+FuboSportsNetwork.us@HD
 FunRoads.us@SD
 G10TV.us@SD
 GCNAmerica.us@SD
@@ -392,7 +390,7 @@ HCTVGovernmentChannel.us@SD
 HCTVPublicAccessChannel.us@SD
 HKTV.us@SD
 HMIPROMZNEWS.us@SD
-HSN.us@East
+HSN.us@West
 HTV1HoustonTelevision.us@SD
 HTV2HoustonTelevision.us@SD
 HappyKids.us@SD
@@ -400,7 +398,6 @@ HarPalGeo.pk@SD
 HarmonyGospelMusicTV.us@SD
 HarvestUSA.in@SD
 HasbroLegends.us@SD
-Heartland.us@Eastern
 HighVisionTV.us@SD
 HillsboroughTV.us@SD
 HisGloryTV.us@SD
@@ -543,6 +540,7 @@ NBC.us@KNTV
 NBC.us@KOAATV
 NBC.us@KRISTV
 NBC.us@KSBY
+NBC.us@KSHBTV
 NBC.us@KTVHDT
 NBC.us@KXASTV
 NBC.us@WBTSCD
@@ -550,7 +548,6 @@ NBC.us@WGBATV
 NBC.us@WHECTV
 NBC.us@WJAR
 NBC.us@WKYC
-NBC.us@WMAQTV
 NBC.us@WMCTV
 NBC.us@WMGTTV
 NBC.us@WNYT
@@ -583,14 +580,14 @@ News12PlusHudsonValley.us@HD
 News12PlusLongIsland.us@HD
 News12PlusNewJersey.us@HD
 News12PlusNewYork.us@HD
-Newsmax2.us@SD
+Newsmax2.us@KPVMLD
 NewsmaxSpanish.us@SD
 NewsoftheWorld.us@Arabic
 NewsoftheWorld.us@Spanish
 NewsoftheWorld.us@USA
 Nickelodeonenespanol.us@SD
 NorCastWeather.us@HD
-OANPlus.us@SD
+OANPlus.us@KPVMLD
 OCNTV.us@SD
 Olelo49.us@SD
 Olelo53.us@SD
@@ -607,8 +604,8 @@ PBS.us@KCET
 PBS.us@KETS
 PBS.us@KHET
 PBS.us@KMOSTV
+PBS.us@KQED
 PBS.us@KUONTV
-PBS.us@KVIE
 PBS.us@WEDQ
 PBS.us@WJXT
 PBS.us@WNJT
@@ -672,7 +669,7 @@ RadioTeleSentinel.us@SD
 RadioTeleWisdom.us@SD
 RadioyTelevisionMarti.us@SD
 RaheNejatTV.us@SD
-RealAmericasVoice.us@KPVMLD
+RealAmericasVoice.us@SD
 RealLifeNetwork.us@HD
 RedADvenirTV.bo@KSCE
 RedApple21.us@SD
@@ -681,8 +678,8 @@ RetrovisionTV.do@HD
 RevryQueer.us@SD
 RightNowTV.us@SD
 Roar.us@KCWX
+Roar.us@KOKITV
 Roar.us@SD
-Roar.us@WTVF
 RockyHillChannel16.us@SD
 SCCurrents.us@SD
 SCVTV.us@SD
@@ -701,8 +698,8 @@ STARRADIOSHOWTV.us@HD
 SUMtvEnglish.us@SD
 SUMtvLatino.us@SD
 SanskarUSA.in@SD
-ScientologyNetwork.us@KSCNTV
 ScientologyNetwork.us@SD
+ScientologyNetwork.us@WFTTTV
 ScottsdaleChannel11.us@SD
 ScreenDreams.us@SD
 Shabakeh7.us@SD
@@ -722,9 +719,9 @@ StarChannelInternational.gr@HD
 StarTrekDeepSpaceNine.us@SD
 StarTrekTheNextGeneration.us@SD
 StarTrekVoyager.us@SD
-Starz.us@East
+Starz.us@West
 StocktonGovTV.us@SD
-StoryTelevision.us@KPVMLD
+StoryTelevision.us@WCIUTV
 StrykTV.us@HD
 SwamijiTVAmerican.at@SD
 TAPTVChannel23.us@SD
@@ -735,7 +732,7 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TCM.us@West
+TBS.us@East
 TCT.us@SD
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
@@ -768,6 +765,7 @@ TelePam.us@SD
 TelemundoCorpusChristi.us@SD
 TemeculaTV.us@SD
 Tempe11.us@SD
+TennisChannel.us@SD
 TeveVidaNetwork.us@SD
 TheBurbankChannel.us@SD
 TheChatShowChannel.uk@SD
@@ -793,9 +791,8 @@ TyCSportsUSA.ar@SD
 UCTV.us@SD
 UncionTV.us@SD
 UniMas.us@KFTRDT
-UniMas.us@KUVNDT
-UniMas.us@WXTVDT
-Univision.us@East
+UniMas.us@Mountain
+UniMas.us@WFUTDT
 Univision.us@WGBODT
 Univision.us@WLTVDT
 Univision.us@West
