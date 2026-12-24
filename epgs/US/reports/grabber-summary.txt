@@ -3,4 +3,4 @@ matched_channels=584
 unmatched_channels=965
 duplicate_channels=0
 channel_nodes=584
-programmes=28716
+programmes=25615
