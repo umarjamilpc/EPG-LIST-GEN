@@ -1,6 +1,6 @@
 kind=merge
-matched_channels=708
-unmatched_channels=854
-duplicate_channels=483
-channel_nodes=708
-programmes=57185
+matched_channels=684
+unmatched_channels=877
+duplicate_channels=477
+channel_nodes=684
+programmes=56348
