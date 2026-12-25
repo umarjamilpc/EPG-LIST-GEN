@@ -23,7 +23,6 @@
 90sKidsTV2.us@SD
 ABC.us@KAAL
 ABC.us@KATC
-ABC.us@KEROTV
 ABC.us@KGTV
 ABC.us@KGUNTV
 ABC.us@KITV
@@ -171,7 +170,6 @@ BXCulture.us@SD
 BXInform.us@SD
 BXInspire.us@SD
 BXOmni.us@SD
-BabyFirst.us@US
 BabyTV.uk@LatinAmerica
 BarkTV.us@SD
 BattlestarGalactica.us@SD
@@ -189,7 +187,6 @@ BigBrother.us@SD
 Binge.us@SD
 BizTV.us@SD
 BlackFamilySitcoms.us@SD
-BloombergTV.us@LiveEvent
 BloombergTV.us@PoliticsLiveEvent
 Bonanza.us@SD
 BotflixKids.us@HD
@@ -206,12 +203,12 @@ CBNFamily.us@SD
 CBNNews.us@SD
 CBS.us@KBZK
 CBS.us@KIROTV
+CBS.us@KMOV
 CBS.us@KMTVTV
 CBS.us@KOLDTV
 CBS.us@KPAXTV
 CBS.us@KRTV
 CBS.us@KTVQ
-CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
 CBS.us@WCBITV
@@ -335,8 +332,8 @@ EBSCinema.us@SD
 EBSMusika.us@SD
 ESPN.us@HD
 ESPN2.us@HD
-ESPNU.us@SD
-EWTN.us@English
+ESPNU.us@HD
+EWTN.us@Spanish
 ElRey.us@SD
 ElbesharaGTV.us@SD
 ElevationChurchNetwork.us@HD
@@ -375,6 +372,7 @@ Fox.us@WAGATV
 Fox.us@WALATV
 Fox.us@WBRC
 Fox.us@WDRB
+Fox.us@WFTXTV
 Fox.us@WFXT
 Fox.us@WHBQTV
 Fox.us@WHNS
@@ -386,8 +384,8 @@ Fox.us@WTVT
 Fox.us@WTXFTV
 Fox.us@WVUEDT
 Fox.us@WXIXTV
-Fox.us@WXMI
 Fox.us@WXXVTV
+Fox.us@West
 FoxNewsInternational.us@SD
 FoxNewsRadio.us@SD
 FoxWeather.us@KTVU
@@ -552,7 +550,7 @@ MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
 MNT.us@KCTV
-MNT.us@KPTV
+MNT.us@WFLD
 MNT.us@WOIO
 MRVTVChannel44.us@SD
 MRVTVChannel45.us@SD
@@ -600,7 +598,6 @@ MuslimNetworkTV.us@SD
 MyDestinationTV.us@SD
 MysteryScienceTheater3000.us@SD
 NATTV.us@SD
-NBC.us@East
 NBC.us@KJRHTV
 NBC.us@KNTV
 NBC.us@KOAATV
@@ -611,11 +608,11 @@ NBC.us@KTVHDT
 NBC.us@KXASTV
 NBC.us@WBTSCD
 NBC.us@WGBATV
+NBC.us@WHECTV
 NBC.us@WJAR
 NBC.us@WKYC
 NBC.us@WMAQTV
 NBC.us@WMCTV
-NBC.us@WMGTTV
 NBC.us@WNYT
 NBC.us@WPTVTV
 NBC.us@WPXI
@@ -623,7 +620,6 @@ NBC.us@WSMVTV
 NBC.us@WTMJTV
 NBC.us@WTVJ
 NBC.us@WVIT
-NBC.us@West
 NBCLXHome.us@HD
 NBCSportsBoston.us@SD
 NBCSportsCaliforniaPlus.us@HD
@@ -820,6 +816,7 @@ StarChannelInternational.gr@HD
 StarTrekDeepSpaceNine.us@SD
 StarTrekTheNextGeneration.us@SD
 StarTrekVoyager.us@SD
+Starz.us@West
 StoryTelevision.us@KPVMLD
 StoryTelevision.us@WCIUTV
 StrykTV.us@HD
@@ -834,8 +831,8 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TBS.us@East
-TCM.us@East
+TBS.us@West
+TCM.us@West
 TCT.us@SD
 TLN.ca@KQSL
 TLNMediaChicago.us@SD
@@ -844,7 +841,7 @@ TNTInternational.ru@SD
 TSTV.us@SD
 TUTV.us@SD
 TV4.us@SD
-TVEInternacionalAmerica.es@SD
+TVEInternacionalAmerica.es@HD
 TVHispanic.us@SD
 TVPanou.ht@SD
 TVQuisqueya.us@SD
@@ -903,12 +900,13 @@ TurismoHD.do@HD
 TyCSportsUSA.ar@SD
 UCTV.us@SD
 UncionTV.us@SD
-UniMas.us@KFTRDT
+UniMas.us@KUVNDT
+UniMas.us@Mountain
 UniMas.us@WFUTDT
 UniMas.us@WXTVDT
 UniMas.us@West
+Univision.us@East
 Univision.us@KMEXDT
-Univision.us@WGBODT
 Univision.us@WLTVDT
 VBSTV.us@SD
 VCAT.us@SD
