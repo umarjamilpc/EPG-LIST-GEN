@@ -48,7 +48,6 @@ BilliardTV.us@SD	primary=grabber-epg	also_in=urls-epg
 BlackInkCrew.us@SD	primary=grabber-epg	also_in=urls-epg
 BlazeLive.us@SD	primary=grabber-epg	also_in=urls-epg
 BloombergOriginals.us@SD	primary=grabber-epg	also_in=urls-epg
-BloombergTV.us@PoliticsLiveEvent	primary=grabber-epg	also_in=urls-epg
 BloombergTV.us@US	primary=grabber-epg	also_in=urls-epg
 BlueBloods.us@SD	primary=grabber-epg	also_in=urls-epg
 Boomerang.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -56,7 +55,6 @@ BounceXL.us@SD	primary=grabber-epg	also_in=urls-epg
 Bravo.us@East	primary=grabber-epg	also_in=urls-epg
 BritBoxMysteries.us@SD	primary=grabber-epg	also_in=urls-epg
 Buzzr.us@SD	primary=grabber-epg	also_in=urls-epg
-CBS.us@KOLDTV	primary=grabber-epg	also_in=urls-epg
 CBSNews247.us@SD	primary=grabber-epg	also_in=urls-epg
 CBSNewsBaltimore.us@SD	primary=grabber-epg	also_in=urls-epg
 CBSNewsBayArea.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -128,7 +126,7 @@ DoveChannel.us@SD	primary=grabber-epg	also_in=urls-epg
 DraftKingsNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
 E.us@East	primary=grabber-epg	also_in=urls-epg
 ESPN.us@SD	primary=grabber-epg	also_in=urls-epg
-ESPN2.us@HD	primary=grabber-epg	also_in=urls-epg
+ESPN2.us@SD	primary=grabber-epg	also_in=urls-epg
 ESPNU.us@SD	primary=grabber-epg	also_in=urls-epg
 EbonyTVbyLionsgate.us@SD	primary=grabber-epg	also_in=urls-epg
 ElectricNow.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -151,12 +149,12 @@ FlicksofFury.us@SD	primary=grabber-epg	also_in=urls-epg
 FoodNetwork.us@East	primary=grabber-epg	also_in=urls-epg
 ForensicFiles.us@SD	primary=grabber-epg	also_in=urls-epg
 ForeverKids.us@SD	primary=grabber-epg	also_in=urls-epg
-Fox.us@KTTV	primary=grabber-epg	also_in=urls-epg
+Fox.us@WHNS	primary=grabber-epg	also_in=urls-epg
 FoxBusinessNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxNewsChannel.us@SD	primary=grabber-epg	also_in=urls-epg
 FoxSports1.us@HD	primary=grabber-epg	also_in=urls-epg
 FoxSports2.us@HD	primary=grabber-epg	also_in=urls-epg
-FoxWeather.us@SD	primary=grabber-epg	also_in=urls-epg
+FoxWeather.us@WFLD	primary=grabber-epg	also_in=urls-epg
 Freeform.us@West	primary=grabber-epg	also_in=urls-epg
 FuboSportsNetwork.us@HD	primary=grabber-epg	also_in=urls-epg
 FunnyAF.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -218,7 +216,7 @@ LoveThePlanet.es@EN	primary=grabber-epg	also_in=urls-epg
 LoveThyNeighbor.us@SD	primary=grabber-epg	also_in=urls-epg
 MLB.us@SD	primary=grabber-epg	also_in=urls-epg
 MLBNetwork.us@SD	primary=grabber-epg	also_in=urls-epg
-MNT.us@KPTV	primary=grabber-epg	also_in=urls-epg
+MNT.us@KCTV	primary=grabber-epg	also_in=urls-epg
 MST3K.us@US	primary=grabber-epg	also_in=urls-epg
 MTV.us@East	primary=grabber-epg	also_in=urls-epg
 MTVBiggestPop.us@US	primary=grabber-epg	also_in=urls-epg
@@ -237,7 +235,7 @@ MovieSphere.us@US	primary=grabber-epg	also_in=urls-epg
 MrBeanAnimated.uk@English	primary=grabber-epg	also_in=urls-epg
 MyTimeMovieNetworkEast.us@SD	primary=grabber-epg	also_in=urls-epg
 NBATV.us@SD	primary=grabber-epg	also_in=urls-epg
-NBC.us@East	primary=grabber-epg	also_in=urls-epg
+NBC.us@KSHBTV	primary=grabber-epg	also_in=urls-epg
 NBCComedyVault.us@SD	primary=grabber-epg	also_in=urls-epg
 NBCNewsNOW.us@SD	primary=grabber-epg	also_in=urls-epg
 NBCSportsNOW.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -358,7 +356,7 @@ TCM.us@East	primary=grabber-epg	also_in=urls-epg
 TGJunior.us@SD	primary=grabber-epg	also_in=urls-epg
 TLC.us@East	primary=grabber-epg	also_in=urls-epg
 TMZ.us@SD	primary=grabber-epg	also_in=urls-epg
-TNT.us@West	primary=grabber-epg	also_in=urls-epg
+TNT.us@East	primary=grabber-epg	also_in=urls-epg
 TODAYAllDay.us@SD	primary=grabber-epg	also_in=urls-epg
 TVLandDrama.us@SD	primary=grabber-epg	also_in=urls-epg
 TVLandSitcoms.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -366,6 +364,7 @@ Tastemade.us@US	primary=grabber-epg	also_in=urls-epg
 TeenMom.us@SD	primary=grabber-epg	also_in=urls-epg
 TelemundoTelenovelasClasicas.us@SD	primary=grabber-epg	also_in=urls-epg
 TennisChannel.us@Plus2	primary=grabber-epg	also_in=urls-epg
+TennisChannel.us@SD	primary=grabber-epg	also_in=urls-epg
 TheAddamsFamily.us@SD	primary=grabber-epg	also_in=urls-epg
 TheAmazingRace.us@SD	primary=grabber-epg	also_in=urls-epg
 TheAndyGriffithShow.us@SD	primary=grabber-epg	also_in=urls-epg
@@ -432,4 +431,4 @@ YuGiOh.us@SD	primary=grabber-epg	also_in=urls-epg
 beINSPORTSXTRA.us@SD	primary=grabber-epg	also_in=urls-epg
 beINSPORTSXTRAenEspanol.us@SD	primary=grabber-epg	also_in=urls-epg
 iCarly.us@SD	primary=grabber-epg	also_in=urls-epg
-truTV.us@East	primary=grabber-epg	also_in=urls-epg
+truTV.us@West	primary=grabber-epg	also_in=urls-epg

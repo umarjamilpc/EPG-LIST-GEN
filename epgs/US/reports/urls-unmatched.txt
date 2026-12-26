@@ -204,6 +204,7 @@ BizTV.us@SD
 BlackFamilySitcoms.us@SD
 BloombergOriginals.us@US
 BloombergTV.us@LiveEvent
+BloombergTV.us@PoliticsLiveEvent
 Bonanza.us@SD
 BotflixKids.us@HD
 BotflixNewsNetwork.us@HD
@@ -224,6 +225,7 @@ CBS.us@KBZK
 CBS.us@KIROTV
 CBS.us@KMOV
 CBS.us@KMTVTV
+CBS.us@KOLDTV
 CBS.us@KPAXTV
 CBS.us@KRTV
 CBS.us@KTVQ
@@ -231,7 +233,6 @@ CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
 CBS.us@WCBITV
-CBS.us@WDBJ
 CBS.us@WDEFTV
 CBS.us@WFSB
 CBS.us@WHIOTV
@@ -372,7 +373,7 @@ EBSCinema.us@SD
 EBSMusika.us@SD
 ESNETV.us@SD
 ESPN.us@HD
-ESPN2.us@SD
+ESPN2.us@HD
 ESPNDeportes.us@SD
 ESPNU.us@HD
 ESTV.us@SD
@@ -413,6 +414,7 @@ Fox.us@KRIV
 Fox.us@KSAZTV
 Fox.us@KSTU
 Fox.us@KTBC
+Fox.us@KTTV
 Fox.us@KVVUTV
 Fox.us@WAGATV
 Fox.us@WALATV
@@ -421,7 +423,6 @@ Fox.us@WDRB
 Fox.us@WFTXTV
 Fox.us@WFXT
 Fox.us@WHBQTV
-Fox.us@WHNS
 Fox.us@WITI
 Fox.us@WJBK
 Fox.us@WNYW
@@ -438,7 +439,7 @@ FoxNewsInternational.us@SD
 FoxNewsRadio.us@SD
 FoxSoul.us@SD
 FoxWeather.us@KTVU
-FoxWeather.us@WFLD
+FoxWeather.us@SD
 FoxWeather.us@WOFL
 FreeSpeechTV.us@SD
 FreeStuff.us@SD
@@ -615,7 +616,7 @@ MCN6MainChannel.us@SD
 MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
-MNT.us@KCTV
+MNT.us@KPTV
 MNT.us@WFLD
 MNT.us@WOIO
 MRVTVChannel44.us@SD
@@ -669,12 +670,12 @@ MuslimNetworkTV.us@SD
 MyDestinationTV.us@SD
 MysteryScienceTheater3000.us@SD
 NATTV.us@SD
+NBC.us@East
 NBC.us@KJRHTV
 NBC.us@KNTV
 NBC.us@KOAATV
 NBC.us@KRISTV
 NBC.us@KSBY
-NBC.us@KSHBTV
 NBC.us@KTVHDT
 NBC.us@KXASTV
 NBC.us@WBTSCD
@@ -943,7 +944,7 @@ TED.us@SD
 TLN.ca@KQSL
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
-TNT.us@East
+TNT.us@West
 TNTInternational.ru@SD
 TSTV.us@SD
 TUDN.us@SD
@@ -997,7 +998,6 @@ TelePam.us@SD
 TelemundoCorpusChristi.us@SD
 TemeculaTV.us@SD
 Tempe11.us@SD
-TennisChannel.us@SD
 TennisChannel2.us@SD
 TeveVidaNetwork.us@SD
 TheArchive.us@SD
@@ -1124,4 +1124,4 @@ bonappetit.us@SD
 iHolyfieldTV.us@WHPSCD
 pocketwatch.us@SD
 theDoveTV.us@SD
-truTV.us@West
+truTV.us@East
