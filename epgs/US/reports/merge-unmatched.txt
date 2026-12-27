@@ -33,7 +33,6 @@ ABC.us@KRGVTV
 ABC.us@KSTPTV
 ABC.us@KTRKTV
 ABC.us@KXXV
-ABC.us@WBAYTV
 ABC.us@WBRZTV
 ABC.us@WCPOTV
 ABC.us@WDIODT
@@ -44,6 +43,7 @@ ABC.us@WSBTV
 ABC.us@WSOCTV
 ABC.us@WTVQDT
 ABC.us@WTXLTV
+ABC.us@WWAY
 ABC.us@WWSB
 ABCNewsLive1.us@SD
 ABCNewsLive10.us@SD
@@ -170,7 +170,7 @@ BXCulture.us@SD
 BXInform.us@SD
 BXInspire.us@SD
 BXOmni.us@SD
-BabyFirst.us@US
+BabyFirst.us@Spanish
 BabyTV.uk@LatinAmerica
 BarkTV.us@SD
 BattlestarGalactica.us@SD
@@ -209,13 +209,13 @@ CBS.us@KMOV
 CBS.us@KMTVTV
 CBS.us@KOLDTV
 CBS.us@KPAXTV
-CBS.us@KRTV
 CBS.us@KTVQ
+CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
 CBS.us@WCBITV
+CBS.us@WDBJ
 CBS.us@WDEFTV
-CBS.us@WFSB
 CBS.us@WHIOTV
 CBS.us@WJAXTV
 CBS.us@WKYTTV
@@ -333,7 +333,7 @@ EBSCinema.us@SD
 EBSMusika.us@SD
 ESPN.us@HD
 ESPN2.us@HD
-ESPNU.us@HD
+ESPNU.us@SD
 EWTN.us@Spanish
 ElRey.us@SD
 ElbesharaGTV.us@SD
@@ -358,13 +358,11 @@ FernandinaBeachChannel.us@SD
 FierroaFondoTV.us@SD
 FilAmTVNetwork.us@HD
 FlowersTVUSA.us@SD
-Fox.us@East
 Fox.us@KBSI
 Fox.us@KCPQ
 Fox.us@KDFW
 Fox.us@KMSPTV
 Fox.us@KRIV
-Fox.us@KSAZTV
 Fox.us@KSTU
 Fox.us@KTBC
 Fox.us@KTTV
@@ -376,6 +374,7 @@ Fox.us@WDRB
 Fox.us@WFTXTV
 Fox.us@WFXT
 Fox.us@WHBQTV
+Fox.us@WHNS
 Fox.us@WITI
 Fox.us@WJBK
 Fox.us@WNYW
@@ -386,6 +385,7 @@ Fox.us@WVUEDT
 Fox.us@WXIXTV
 Fox.us@WXMI
 Fox.us@WXXVTV
+Fox.us@West
 FoxNewsInternational.us@SD
 FoxNewsRadio.us@SD
 FoxWeather.us@KTVU
@@ -393,7 +393,7 @@ FoxWeather.us@SD
 FoxWeather.us@WOFL
 FreeSpeechTV.us@SD
 FreeStuff.us@SD
-FuboSportsNetwork.us@SD
+FuboSportsNetwork.us@HD
 FunRoads.us@SD
 G10TV.us@SD
 GCNAmerica.us@SD
@@ -432,7 +432,7 @@ HCTVGovernmentChannel.us@SD
 HCTVPublicAccessChannel.us@SD
 HKTV.us@SD
 HMIPROMZNEWS.us@SD
-HSN.us@West
+HSN.us@East
 HTV1HoustonTelevision.us@SD
 HTV2HoustonTelevision.us@SD
 HallmarkMystery.us@East
@@ -550,7 +550,6 @@ MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
 MNT.us@KPTV
-MNT.us@WFLD
 MNT.us@WOIO
 MRVTVChannel44.us@SD
 MRVTVChannel45.us@SD
@@ -599,11 +598,11 @@ MyDestinationTV.us@SD
 MysteryScienceTheater3000.us@SD
 NATTV.us@SD
 NBC.us@East
-NBC.us@KJRHTV
 NBC.us@KNTV
 NBC.us@KOAATV
 NBC.us@KRISTV
 NBC.us@KSBY
+NBC.us@KSHBTV
 NBC.us@KTVHDT
 NBC.us@KXASTV
 NBC.us@WBTSCD
@@ -677,6 +676,7 @@ OvercomersTV.us@SD
 OxygenTrueCrime.us@East
 PBCTVChannel20.us@SD
 PBCTapeshTV.us@SD
+PBS.us@East
 PBS.us@KCET
 PBS.us@KETS
 PBS.us@KHET
@@ -686,7 +686,6 @@ PBS.us@KUONTV
 PBS.us@KVIE
 PBS.us@WEDQ
 PBS.us@WJXT
-PBS.us@WNJT
 PBSKidsAlaska.us@SD
 PBSKidsEasternCentral.us@SD
 PBSKidsHawaii.us@SD
@@ -757,7 +756,7 @@ RaheNejatTV.us@SD
 RaiWorldPremium.it@SD
 RallyTV.us@SD
 Rawhide.us@SD
-RealAmericasVoice.us@SD
+RealAmericasVoice.us@KPVMLD
 RealLifeNetwork.us@HD
 RecipeTV.us@SD
 RedADvenirTV.bo@KSCE
@@ -819,6 +818,7 @@ StarChannelInternational.gr@HD
 StarTrekDeepSpaceNine.us@SD
 StarTrekTheNextGeneration.us@SD
 StarTrekVoyager.us@SD
+Starz.us@West
 StoryTelevision.us@KPVMLD
 StoryTelevision.us@WCIUTV
 StrykTV.us@HD
@@ -833,13 +833,13 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TBS.us@East
+TBS.us@West
 TCM.us@West
 TCT.us@SD
 TLN.ca@KQSL
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
-TNTInternational.ru@SD
+TNT.us@West
 TSTV.us@SD
 TUTV.us@SD
 TV4.us@SD
@@ -901,13 +901,14 @@ TurismoHD.do@HD
 TyCSportsUSA.ar@SD
 UCTV.us@SD
 UncionTV.us@SD
-UniMas.us@KFTRDT
+UniMas.us@Central
 UniMas.us@KUVNDT
+UniMas.us@Mountain
 UniMas.us@WFUTDT
-UniMas.us@West
-Univision.us@East
+UniMas.us@WXTVDT
 Univision.us@KMEXDT
 Univision.us@WGBODT
+Univision.us@WLTVDT
 VBSTV.us@SD
 VCAT.us@SD
 VH010RobotMusicTelevision.us@HD
@@ -950,8 +951,8 @@ WhitePlainsCommunityMedia.us@SD
 WillametteFallsMediaCenter.us@SD
 Willow.us@SD
 WindowTV.us@SD
+WorldChannel.us@KOCETV
 WorldChannel.us@SD
-WorldChannel.us@WGTV
 WorldHarvestTV.us@SD
 YTATV.us@SD
 YouDotGov.us@SD
