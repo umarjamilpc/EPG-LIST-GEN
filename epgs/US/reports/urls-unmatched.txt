@@ -25,6 +25,7 @@
 90sKidsTV2.us@SD
 ABC.us@East
 ABC.us@KAAL
+ABC.us@KATC
 ABC.us@KEROTV
 ABC.us@KGTV
 ABC.us@KGUNTV
@@ -37,7 +38,6 @@ ABC.us@KTRKTV
 ABC.us@KXXV
 ABC.us@WBAYTV
 ABC.us@WBRZTV
-ABC.us@WCPOTV
 ABC.us@WDIODT
 ABC.us@WEWSTV
 ABC.us@WFTV
@@ -143,7 +143,6 @@ AmericaTeVe.us@SD
 AmericanHorrors.us@SD
 AmericanNinjaWarrior.us@SD
 AmericasNextTopModel.us@SD
-AmericasVoice.us@SD
 Ameritrade.us@SD
 AmuTV.us@SD
 AneflixLive.us@HD
@@ -203,6 +202,7 @@ Binge.us@SD
 BizTV.us@SD
 BlackFamilySitcoms.us@SD
 BloombergOriginals.us@US
+BloombergTV.us@LiveEvent
 BloombergTV.us@PoliticsLiveEvent
 Bonanza.us@SD
 BotflixKids.us@HD
@@ -228,12 +228,12 @@ CBS.us@KOLDTV
 CBS.us@KPAXTV
 CBS.us@KRTV
 CBS.us@KTVQ
-CBS.us@KWTVDT
 CBS.us@KZTV
 CBS.us@WANF
 CBS.us@WCBITV
 CBS.us@WDBJ
 CBS.us@WDEFTV
+CBS.us@WFSB
 CBS.us@WHIOTV
 CBS.us@WJAXTV
 CBS.us@WKYTTV
@@ -282,7 +282,7 @@ CanelaTV.us@SD
 CapitalCityConnectionMontgomery.us@SD
 CarChase.us@SD
 CarsTV.us@SD
-CartoonNetwork.us@West
+CartoonNetwork.us@East
 CatholicFaithNetwork.us@SD
 CatholicTV.us@SD
 CelebritySceneTV.us@SD
@@ -371,9 +371,8 @@ Dynasty.us@SD
 EBSCinema.us@SD
 EBSMusika.us@SD
 ESPN.us@SD
-ESPN2.us@SD
+ESPN2.us@HD
 ESPNDeportes.us@SD
-ESPNU.us@HD
 ESTV.us@SD
 EWTN.us@English
 EWTN.us@Spanish
@@ -405,8 +404,8 @@ FilmRiseForensicFiles.us@SD
 FlowersTVUSA.us@SD
 Fox.us@East
 Fox.us@KBSI
-Fox.us@KCPQ
 Fox.us@KDFW
+Fox.us@KMSPTV
 Fox.us@KRIV
 Fox.us@KSAZTV
 Fox.us@KSTU
@@ -436,8 +435,8 @@ FoxDeportes.us@SD
 FoxNewsInternational.us@SD
 FoxNewsRadio.us@SD
 FoxSoul.us@SD
+FoxWeather.us@KTVU
 FoxWeather.us@SD
-FoxWeather.us@WFLD
 FoxWeather.us@WOFL
 FreeSpeechTV.us@SD
 FreeStuff.us@SD
@@ -468,7 +467,6 @@ GlobalBuddhistNetwork.us@SD
 GlobalFashionChannel.us@SD
 GlobalWorldTV.us@SD
 GodsLearningChannel.us@KPCBDT
-GolazoNetwork.us@SD
 GoodLife45.us@SD
 GospelTruthTV.us@SD
 GovernmentTV16.us@SD
@@ -514,6 +512,7 @@ INSP.us@SD
 INWILD.nl@SD
 IONMystery.us@SD
 IONPlus.us@East
+ImamHusseinTV3.iq@SD
 ImanTV.us@SD
 ImpactNetwork.us@SD
 InTouchPlus.us@HD
@@ -615,8 +614,8 @@ MCN6MusicChannel.us@SD
 MCPSSTV.us@SD
 MMATV.us@SD
 MNT.us@KCTV
+MNT.us@KPTV
 MNT.us@WFLD
-MNT.us@WOIO
 MRVTVChannel44.us@SD
 MRVTVChannel45.us@SD
 MSNOW.us@SD
@@ -668,7 +667,6 @@ MuslimNetworkTV.us@SD
 MyDestinationTV.us@SD
 MysteryScienceTheater3000.us@SD
 NATTV.us@SD
-NBC.us@East
 NBC.us@KJRHTV
 NBC.us@KNTV
 NBC.us@KOAATV
@@ -689,19 +687,16 @@ NBC.us@WNYT
 NBC.us@WPTVTV
 NBC.us@WPXI
 NBC.us@WSMVTV
+NBC.us@WTMJTV
 NBC.us@WTVJ
 NBC.us@WVIT
 NBC.us@West
-NBCLX.us@SD
 NBCLXHome.us@HD
-NBCSportsBoston.us@SD
-NBCSportsCaliforniaPlus.us@HD
 NCMEducationalKidsChannel.us@SD
 NCMGovernmentPoliticsChannel.us@SD
 NCMMainChannel.us@SD
 NCTV79.us@SD
 NESN.us@SD
-NFLRedZone.us@SD
 NHRATV.us@SD
 NMBTV.us@SD
 NOST.us@SD
@@ -717,7 +712,7 @@ NatickGovernmentChannel.us@SD
 NatickPublicAccessChannel.us@SD
 News12Bronx.us@SD
 News12Brooklyn.us@SD
-News12Conneticut.us@SD
+News12Connecticut.us@SD
 News12HudsonValley.us@SD
 News12LongIsland.us@SD
 News12NewJersey.us@SD
@@ -735,7 +730,7 @@ NewsoftheWorld.us@USA
 Nickelodeonenespanol.us@SD
 NorCastWeather.us@HD
 Novelisima.us@SD
-OANPlus.us@SD
+OANPlus.us@KPVMLD
 OCNTV.us@SD
 Olelo49.us@SD
 Olelo53.us@SD
@@ -750,12 +745,11 @@ OrangeGovernmentAccessTV.us@SD
 OutdoorAmerica.us@SD
 Outlaw.us@WGGSTV
 OvercomersTV.us@SD
-OxygenTrueCrime.us@East
 PBCTVChannel20.us@SD
 PBCTapeshTV.us@SD
-PBS.us@East
 PBS.us@KCET
 PBS.us@KETS
+PBS.us@KHET
 PBS.us@KMOSTV
 PBS.us@KQED
 PBS.us@KUONTV
@@ -1084,7 +1078,6 @@ WPSTV.us@SD
 WSOCNow.us@SD
 WVCULP.us@SD
 WVVHCD181.us@HD
-WWENetwork.us@SD
 WWONTVChannel48.us@SD
 WatchitScream.us@SD
 WeHoTV.us@SD
@@ -1117,7 +1110,6 @@ YumaChannel72.us@SD
 YumaChannel73.us@SD
 ZarinTV.us@SD
 ZoomNews.us@SD
-beINSportsUSA.us@SD
 bonappetit.us@SD
 iHolyfieldTV.us@WHPSCD
 pocketwatch.us@SD
