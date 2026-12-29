@@ -14,7 +14,6 @@ BBCAmerica.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BBCEarth.uk@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BBCFood.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BilliardTV.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-BloombergOriginals.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Boomerang.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 BounceXL.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Bravo.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -24,8 +23,9 @@ CBSNewsPittsburgh.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CBSSportsGolazoNetwork.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CBSSportsHQ.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CMT.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+CNN.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CSI.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-CartoonNetwork.us@West	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+CartoonNetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Cinemax.us@West	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CinemaxClassics.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 CinemaxHits.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -46,7 +46,7 @@ DisneyJunior.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 DisneyXD.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 DoveChannel.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 DraftKingsNetwork.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-ESPN.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+ESPN.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 ESPN2.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 ESPNU.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 EbonyTVbyLionsgate.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -61,6 +61,7 @@ FoodNetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxNewsChannel.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxSports1.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FoxSports2.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+FoxWeather.us@WFLD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 FuboSportsNetwork.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Fuse.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 GameShowCentral.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -106,10 +107,10 @@ NickJr.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Nickelodeon.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Nicktoons.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Nosey.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+OANPlus.us@KPVMLD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 OWN.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 OutdoorChannel.us@HD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 PBRRidePass.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-PBS.us@WNJT	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 PBSRetro.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 ParamountNetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 PlutoTVSpotlight.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -117,7 +118,6 @@ PokerGo.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Portlandia.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 QVC.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 QVC2.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-RealAmericasVoice.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 RealWild.uk@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Reelz.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Revry.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -136,6 +136,7 @@ StarzComedy.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 StoriesbyAMC.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Survivor.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TBS.us@West	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
+TCM.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TGJunior.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TMZ.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TNT.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -160,7 +161,6 @@ TribecaChannel.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 TrueCrimeNow.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 USANetwork.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 Unidentified.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-Univision.us@WLTVDT	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 UnsolvedMysteries.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 VH1.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 WaypointTV.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
@@ -171,4 +171,3 @@ WomensSportsNetwork.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 WorldPokerTour.us@US	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 WuTangCollection.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
 beINSPORTSXTRA.us@SD	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
-truTV.us@East	primary=epg-xdbezrvvbu.xml.gz	also_in=guide.xml.gz
