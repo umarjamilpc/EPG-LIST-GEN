@@ -1,6 +1,6 @@
 kind=urls
-matched_channels=548
-unmatched_channels=991
-duplicate_channels=173
-channel_nodes=548
-programmes=100018
+matched_channels=546
+unmatched_channels=1002
+duplicate_channels=179
+channel_nodes=546
+programmes=100606
