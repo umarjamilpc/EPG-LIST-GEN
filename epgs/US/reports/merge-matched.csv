@@ -8,7 +8,7 @@ tvg_id,epg_id_matched,source,duplicate_sources
 80sRewind.us@SD,80sRewind.us@SD,grabber-epg,urls-epg
 90sThrowback.us@SD,90sThrowback.us@SD,grabber-epg,urls-epg
 ABC.us@East,ABC.us@East,grabber-epg,urls-epg
-ABC.us@WFTV,ABC.us@WFTV,grabber-epg,
+ABC.us@KXXV,ABC.us@KXXV,grabber-epg,
 AcapulcoShore.us@US,AcapulcoShore.us@US,grabber-epg,urls-epg
 ACCDigitalNetwork.us@SD,ACCDigitalNetwork.us@SD,grabber-epg,urls-epg
 ACCNetwork.us@SD,ACCNetwork.us@SD,grabber-epg,urls-epg
@@ -45,7 +45,8 @@ AutenticTravel.de@SD,AutenticTravel.de@SD,grabber-epg,
 AWE.us@SD,AWE.us@SD,urls-epg,
 AWEPlus.us@KPVMLD,AWEPlus.us@KPVMLD,urls-epg,
 AXSTV.us@SD,AXSTV.us@SD,urls-epg,
-BabyFirst.us@US,BabyFirst.us@US,grabber-epg,urls-epg
+BabyFirst.us@Spanish,BabyFirst.us@Spanish,urls-epg,
+BabyFirst.us@US,BabyFirst.us@US,grabber-epg,
 BabySharkTV.us@SD,BabySharkTV.us@SD,grabber-epg,urls-epg
 BabyTV.uk@LatinAmerica,BabyTV.uk@LatinAmerica,urls-epg,
 Backstage.us@SD,Backstage.us@SD,grabber-epg,urls-epg
@@ -69,8 +70,8 @@ BilliardTV.us@SD,BilliardTV.us@SD,grabber-epg,urls-epg
 BlackInkCrew.us@SD,BlackInkCrew.us@SD,grabber-epg,urls-epg
 BlazeLive.us@SD,BlazeLive.us@SD,grabber-epg,urls-epg
 BloombergOriginals.us@SD,BloombergOriginals.us@SD,grabber-epg,urls-epg
-BloombergOriginals.us@US,BloombergOriginals.us@US,grabber-epg,
-BloombergTV.us@PoliticsLiveEvent,BloombergTV.us@PoliticsLiveEvent,grabber-epg,urls-epg
+BloombergOriginals.us@US,BloombergOriginals.us@US,grabber-epg,urls-epg
+BloombergTV.us@LiveEvent,BloombergTV.us@LiveEvent,grabber-epg,urls-epg
 BloombergTV.us@US,BloombergTV.us@US,grabber-epg,urls-epg
 BlueBloods.us@SD,BlueBloods.us@SD,grabber-epg,urls-epg
 bonappetit.us@SD,bonappetit.us@SD,grabber-epg,urls-epg
@@ -88,8 +89,8 @@ CarChase.us@SD,CarChase.us@SD,urls-epg,
 CarsTV.us@SD,CarsTV.us@SD,grabber-epg,urls-epg
 CartoonNetwork.us@West,CartoonNetwork.us@West,grabber-epg,urls-epg
 CBNNews.us@SD,CBNNews.us@SD,urls-epg,
-CBS.us@WTKR,CBS.us@WTKR,grabber-epg,
-CBS.us@WVLTTV,CBS.us@WVLTTV,urls-epg,
+CBS.us@KIROTV,CBS.us@KIROTV,grabber-epg,
+CBS.us@WDEFTV,CBS.us@WDEFTV,urls-epg,
 CBSNews247.us@SD,CBSNews247.us@SD,grabber-epg,urls-epg
 CBSNewsBaltimore.us@SD,CBSNewsBaltimore.us@SD,grabber-epg,urls-epg
 CBSNewsBayArea.us@SD,CBSNewsBayArea.us@SD,grabber-epg,urls-epg
@@ -162,7 +163,7 @@ CuriosityNOW.de@EN,CuriosityNOW.de@EN,grabber-epg,urls-epg
 DangerTV.us@SD,DangerTV.us@SD,grabber-epg,urls-epg
 DarkMatterTV.us@SD,DarkMatterTV.us@SD,grabber-epg,urls-epg
 Dateline247.us@SD,Dateline247.us@SD,grabber-epg,urls-epg
-DaystarTV.us@WSLFLD,DaystarTV.us@WSLFLD,grabber-epg,
+DaystarTV.us@SD,DaystarTV.us@SD,grabber-epg,
 DaystarTVEspanol.us@SD,DaystarTVEspanol.us@SD,grabber-epg,
 DealorNoDeal.us@SD,DealorNoDeal.us@SD,grabber-epg,urls-epg
 Degrassi.us@US,Degrassi.us@US,grabber-epg,urls-epg
@@ -189,6 +190,7 @@ EnlaceTBN.us@SD,EnlaceTBN.us@SD,grabber-epg,
 EntertainmentTonight.us@SD,EntertainmentTonight.us@SD,grabber-epg,urls-epg
 ESNETV.us@SD,ESNETV.us@SD,grabber-epg,
 ESPN.us@SD,ESPN.us@SD,grabber-epg,urls-epg
+ESPN2.us@HD,ESPN2.us@HD,urls-epg,
 ESPN2.us@SD,ESPN2.us@SD,grabber-epg,urls-epg
 ESPNDeportes.us@SD,ESPNDeportes.us@SD,grabber-epg,urls-epg
 ESPNU.us@HD,ESPNU.us@HD,grabber-epg,urls-epg
@@ -210,7 +212,7 @@ FlicksofFury.us@SD,FlicksofFury.us@SD,grabber-epg,urls-epg
 FoodNetwork.us@East,FoodNetwork.us@East,grabber-epg,urls-epg
 ForensicFiles.us@SD,ForensicFiles.us@SD,grabber-epg,urls-epg
 ForeverKids.us@SD,ForeverKids.us@SD,grabber-epg,urls-epg
-Fox.us@WVUEDT,Fox.us@WVUEDT,grabber-epg,urls-epg
+Fox.us@KRIV,Fox.us@KRIV,grabber-epg,urls-epg
 FoxBusinessNetwork.us@SD,FoxBusinessNetwork.us@SD,grabber-epg,urls-epg
 FoxDeportes.us@SD,FoxDeportes.us@SD,grabber-epg,urls-epg
 FoxNewsChannel.us@SD,FoxNewsChannel.us@SD,grabber-epg,urls-epg
@@ -221,13 +223,14 @@ FoxWeather.us@SD,FoxWeather.us@SD,grabber-epg,urls-epg
 FreeSpeechTV.us@SD,FreeSpeechTV.us@SD,urls-epg,
 FrightFlix.us@SD,FrightFlix.us@SD,grabber-epg,
 FTFSports.us@SD,FTFSports.us@SD,grabber-epg,
+FuboSportsNetwork.us@HD,FuboSportsNetwork.us@HD,urls-epg,
 FuboSportsNetwork.us@SD,FuboSportsNetwork.us@SD,grabber-epg,urls-epg
 FunnyAF.us@SD,FunnyAF.us@SD,grabber-epg,urls-epg
 Fuse.us@East,Fuse.us@East,grabber-epg,urls-epg
 FX.us@East,FX.us@East,grabber-epg,urls-epg
 FXX.us@East,FXX.us@East,grabber-epg,urls-epg
 FYI.us@East,FYI.us@East,grabber-epg,urls-epg
-Galavision.us@EastHD,Galavision.us@EastHD,urls-epg,
+Galavision.us@West,Galavision.us@West,urls-epg,
 GalxyTV.us@SD,GalxyTV.us@SD,grabber-epg,urls-epg
 GameShowCentral.us@SD,GameShowCentral.us@SD,grabber-epg,urls-epg
 GameShowNetwork.us@East,GameShowNetwork.us@East,grabber-epg,urls-epg
@@ -251,8 +254,8 @@ HappyDays.us@SD,HappyDays.us@SD,grabber-epg,urls-epg
 HasbroLegends.us@SD,HasbroLegends.us@SD,urls-epg,
 HauntTV.ca@SD,HauntTV.ca@SD,grabber-epg,urls-epg
 HBCUGOSports.us@SD,HBCUGOSports.us@SD,grabber-epg,urls-epg
+HBO.us@East,HBO.us@East,grabber-epg,urls-epg
 Heartland.us@Eastern,Heartland.us@Eastern,grabber-epg,urls-epg
-Heartland.us@Web,Heartland.us@Web,grabber-epg,urls-epg
 HerSphere.us@SD,HerSphere.us@SD,grabber-epg,urls-epg
 History.us@East,History.us@East,grabber-epg,urls-epg
 HistoryHit.uk@SD,HistoryHit.uk@SD,grabber-epg,urls-epg
@@ -326,10 +329,10 @@ MidsomerMurders.us@SD,MidsomerMurders.us@SD,grabber-epg,urls-epg
 MissionImpossible.us@SD,MissionImpossible.us@SD,grabber-epg,urls-epg
 Misteriossinresolver.us@SD,Misteriossinresolver.us@SD,grabber-epg,urls-epg
 MLB.us@SD,MLB.us@SD,grabber-epg,urls-epg
-MNT.us@WOIO,MNT.us@WOIO,grabber-epg,urls-epg
+MNT.us@WFLD,MNT.us@WFLD,grabber-epg,urls-epg
 MoreTVDrama.us@SD,MoreTVDrama.us@SD,grabber-epg,urls-epg
 MoreTVSitcoms.us@SD,MoreTVSitcoms.us@SD,grabber-epg,urls-epg
-Movies.us@SD,Movies.us@SD,urls-epg,
+Movies.us@KPVMLD,Movies.us@KPVMLD,urls-epg,
 MovieSphere.us@US,MovieSphere.us@US,grabber-epg,urls-epg
 MovieSphereGold.us@WFXT,MovieSphereGold.us@WFXT,urls-epg,
 MrBeanAnimated.uk@English,MrBeanAnimated.uk@English,grabber-epg,urls-epg
@@ -349,8 +352,7 @@ NashBridges.us@SD,NashBridges.us@SD,grabber-epg,urls-epg
 NationalGeographic.us@East,NationalGeographic.us@East,grabber-epg,urls-epg
 NationalGeographicWild.us@East,NationalGeographicWild.us@East,grabber-epg,urls-epg
 NBATV.us@SD,NBATV.us@SD,grabber-epg,urls-epg
-NBC.us@KXASTV,NBC.us@KXASTV,grabber-epg,
-NBC.us@WTMJTV,NBC.us@WTMJTV,urls-epg,
+NBC.us@KXASTV,NBC.us@KXASTV,grabber-epg,urls-epg
 NBCComedyVault.us@SD,NBCComedyVault.us@SD,grabber-epg,urls-epg
 NBCLXHome.us@HD,NBCLXHome.us@HD,urls-epg,
 NBCNewsNOW.us@SD,NBCNewsNOW.us@SD,grabber-epg,urls-epg
@@ -363,7 +365,7 @@ News12Brooklyn.us@SD,News12Brooklyn.us@SD,urls-epg,
 News12HudsonValley.us@SD,News12HudsonValley.us@SD,urls-epg,
 News12NewYork.us@SD,News12NewYork.us@SD,grabber-epg,urls-epg
 News12Westchester.us@SD,News12Westchester.us@SD,urls-epg,
-Newsmax2.us@SD,Newsmax2.us@SD,grabber-epg,urls-epg
+Newsmax2.us@KPVMLD,Newsmax2.us@KPVMLD,grabber-epg,urls-epg
 NewsmaxTV.us@SD,NewsmaxTV.us@SD,grabber-epg,urls-epg
 Newsy.us@SD,Newsy.us@SD,grabber-epg,urls-epg
 NFLChannel.us@SD,NFLChannel.us@SD,grabber-epg,urls-epg
@@ -380,7 +382,8 @@ Nosey.us@US,Nosey.us@US,grabber-epg,urls-epg
 NOST.us@SD,NOST.us@SD,urls-epg,
 Novelisima.us@SD,Novelisima.us@SD,grabber-epg,
 NRBTV.us@SD,NRBTV.us@SD,urls-epg,
-OANPlus.us@KPVMLD,OANPlus.us@KPVMLD,grabber-epg,urls-epg
+OANPlus.us@KPVMLD,OANPlus.us@KPVMLD,urls-epg,
+OANPlus.us@SD,OANPlus.us@SD,grabber-epg,urls-epg
 OneAmericaNewsNetwork.us@SD,OneAmericaNewsNetwork.us@SD,grabber-epg,urls-epg
 OnePiece.us@US,OnePiece.us@US,grabber-epg,urls-epg
 OnTV4U.us@SD,OnTV4U.us@SD,grabber-epg,
@@ -396,7 +399,7 @@ ParamountMovieChannel.us@SD,ParamountMovieChannel.us@SD,grabber-epg,urls-epg
 ParamountNetwork.us@East,ParamountNetwork.us@East,grabber-epg,urls-epg
 ParamountPlusPicks.us@SD,ParamountPlusPicks.us@SD,grabber-epg,urls-epg
 PBRRidePass.us@SD,PBRRidePass.us@SD,grabber-epg,urls-epg
-PBS.us@WNJT,PBS.us@WNJT,grabber-epg,urls-epg
+PBS.us@WEDQ,PBS.us@WEDQ,grabber-epg,urls-epg
 PBSAntiquesRoadshow.us@SD,PBSAntiquesRoadshow.us@SD,grabber-epg,urls-epg
 PBSKids.us@SD,PBSKids.us@SD,grabber-epg,urls-epg
 PBSNature.us@SD,PBSNature.us@SD,grabber-epg,urls-epg
@@ -510,7 +513,7 @@ StarzEncoreSpanish.us@East,StarzEncoreSpanish.us@East,grabber-epg,
 StarzKidsFamily.us@East,StarzKidsFamily.us@East,grabber-epg,urls-epg
 StingrayGreatestHolidayHits.us@SD,StingrayGreatestHolidayHits.us@SD,grabber-epg,
 StoriesbyAMC.us@SD,StoriesbyAMC.us@SD,grabber-epg,urls-epg
-StoryTelevision.us@WCIUTV,StoryTelevision.us@WCIUTV,urls-epg,
+StoryTelevision.us@KPVMLD,StoryTelevision.us@KPVMLD,urls-epg,
 SuperSimpleSongs.us@SD,SuperSimpleSongs.us@SD,grabber-epg,
 Survivor.us@SD,Survivor.us@SD,grabber-epg,urls-epg
 SwerveCombat.us@SD,SwerveCombat.us@SD,urls-epg,
@@ -519,14 +522,12 @@ SYFY.us@East,SYFY.us@East,grabber-epg,urls-epg
 Tastemade.us@US,Tastemade.us@US,grabber-epg,urls-epg
 TastemadeTravel.us@SD,TastemadeTravel.us@SD,grabber-epg,urls-epg
 TBN.us@East,TBN.us@East,grabber-epg,urls-epg
-TBS.us@East,TBS.us@East,grabber-epg,urls-epg
 TBS.us@West,TBS.us@West,grabber-epg,urls-epg
-TCM.us@East,TCM.us@East,grabber-epg,urls-epg
+TCM.us@West,TCM.us@West,grabber-epg,urls-epg
 TED.us@SD,TED.us@SD,grabber-epg,urls-epg
 TeenMom.us@SD,TeenMom.us@SD,grabber-epg,urls-epg
 TelemundoTelenovelasClasicas.us@SD,TelemundoTelenovelasClasicas.us@SD,grabber-epg,urls-epg
 TennisChannel.us@Plus2,TennisChannel.us@Plus2,grabber-epg,urls-epg
-TennisChannel.us@SD,TennisChannel.us@SD,grabber-epg,urls-epg
 TennisChannel2.us@SD,TennisChannel2.us@SD,urls-epg,
 TGJunior.us@SD,TGJunior.us@SD,grabber-epg,urls-epg
 TheAddamsFamily.us@SD,TheAddamsFamily.us@SD,grabber-epg,urls-epg
@@ -542,7 +543,7 @@ TheCountryNetwork.us@SD,TheCountryNetwork.us@SD,urls-epg,
 TheDesignNetwork.us@SD,TheDesignNetwork.us@SD,grabber-epg,urls-epg
 TheFirstTV.us@SD,TheFirstTV.us@SD,grabber-epg,urls-epg
 TheGrahamNortonShow.uk@SD,TheGrahamNortonShow.uk@SD,grabber-epg,urls-epg
-TheGrioTV.us@SD,TheGrioTV.us@SD,grabber-epg,urls-epg
+TheGrioTV.us@FAST,TheGrioTV.us@FAST,grabber-epg,urls-epg
 TheHillTV.us@SD,TheHillTV.us@SD,grabber-epg,
 TheJamieOliverChannel.us@SD,TheJamieOliverChannel.us@SD,grabber-epg,urls-epg
 TheJudgeJudyChannel.us@SD,TheJudgeJudyChannel.us@SD,grabber-epg,urls-epg
@@ -562,6 +563,7 @@ ThreesCompany.us@SD,ThreesCompany.us@SD,grabber-epg,urls-epg
 TinyHouseNation.us@SD,TinyHouseNation.us@SD,grabber-epg,urls-epg
 TLN.ca@KQSL,TLN.ca@KQSL,urls-epg,
 TMZ.us@SD,TMZ.us@SD,grabber-epg,urls-epg
+TNT.us@East,TNT.us@East,grabber-epg,urls-epg
 TNT.us@West,TNT.us@West,grabber-epg,urls-epg
 TODAYAllDay.us@SD,TODAYAllDay.us@SD,grabber-epg,urls-epg
 ToonamiAftermath.us@East,ToonamiAftermath.us@East,urls-epg,
@@ -602,6 +604,7 @@ TVSWomenSports.us@SD,TVSWomenSports.us@SD,grabber-epg,
 Unbeaten.us@SD,Unbeaten.us@SD,grabber-epg,urls-epg
 Unidentified.us@SD,Unidentified.us@SD,grabber-epg,urls-epg
 UniMas.us@Central,UniMas.us@Central,grabber-epg,urls-epg
+UniMas.us@West,UniMas.us@West,grabber-epg,
 UniversalCinema.us@SD,UniversalCinema.us@SD,grabber-epg,
 UniversalComedy.us@SD,UniversalComedy.us@SD,grabber-epg,
 UniversalCrime.us@East,UniversalCrime.us@East,grabber-epg,urls-epg
@@ -644,7 +647,7 @@ WineWatchesWhiskey.us@HD,WineWatchesWhiskey.us@HD,grabber-epg,
 WipeoutXtra.us@SD,WipeoutXtra.us@SD,grabber-epg,urls-epg
 Wired2FishTV.us@SD,Wired2FishTV.us@SD,grabber-epg,
 WomensSportsNetwork.us@SD,WomensSportsNetwork.us@SD,grabber-epg,urls-epg
-WorldChannel.us@WGTV,WorldChannel.us@WGTV,grabber-epg,
+WorldChannel.us@SD,WorldChannel.us@SD,grabber-epg,
 WorldPokerTour.us@US,WorldPokerTour.us@US,grabber-epg,urls-epg
 WPLG101.us@HD,WPLG101.us@HD,grabber-epg,
 WuTangCollection.us@SD,WuTangCollection.us@SD,grabber-epg,urls-epg
