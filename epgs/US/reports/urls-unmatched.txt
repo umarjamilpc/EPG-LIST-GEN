@@ -30,6 +30,7 @@ ABC.us@KGTV
 ABC.us@KGUNTV
 ABC.us@KITV
 ABC.us@KIVITV
+ABC.us@KMGHTV
 ABC.us@KNXVTV
 ABC.us@KRGVTV
 ABC.us@KSTPTV
@@ -96,7 +97,7 @@ AccessSacramentoChannel17.us@SD
 AccessTuolumne.us@SD
 AccessVisionChannel16.us@SD
 AccessVisionChannel17.us@SD
-AceTV.us@SD
+AceTV.us@KCKSLD
 AdrenalinaPuraTV.us@SD
 AdultSwim.us@West
 AdultSwimAquaTeenHungerForce.us@SD
@@ -192,6 +193,7 @@ Binge.us@SD
 BizTV.us@SD
 BlackFamilySitcoms.us@SD
 BloombergTV.us@LiveEvent
+BloombergTV.us@PoliticsLiveEvent
 Bonanza.us@SD
 BotflixKids.us@HD
 BotflixNewsNetwork.us@HD
@@ -209,7 +211,6 @@ CBNFamily.us@SD
 CBS.us@KBZK
 CBS.us@KCTV
 CBS.us@KIROTV
-CBS.us@KMOV
 CBS.us@KMTVTV
 CBS.us@KOLDTV
 CBS.us@KPAXTV
@@ -226,6 +227,7 @@ CBS.us@WFSB
 CBS.us@WHIOTV
 CBS.us@WJAXTV
 CBS.us@WKYTTV
+CBS.us@WOIO
 CBS.us@WTKR
 CBS.us@WTVF
 CBS.us@WTVRTV
@@ -348,6 +350,7 @@ EBSCinema.us@SD
 EBSMusika.us@SD
 ESNETV.us@SD
 ESPN.us@SD
+ESPN2.us@HD
 ESTV.us@SD
 EWTN.us@Spanish
 ElRey.us@SD
@@ -380,6 +383,7 @@ FlowersTVUSA.us@SD
 Fox.us@East
 Fox.us@KBSI
 Fox.us@KCPQ
+Fox.us@KDFW
 Fox.us@KMSPTV
 Fox.us@KPTV
 Fox.us@KRIV
@@ -388,7 +392,6 @@ Fox.us@KSTU
 Fox.us@KTBC
 Fox.us@KTTV
 Fox.us@KTVU
-Fox.us@KVVUTV
 Fox.us@WAGATV
 Fox.us@WALATV
 Fox.us@WBRC
@@ -420,8 +423,8 @@ GCNAmerica.us@SD
 GCOtv.us@SD
 GEBNetwork.us@KBPXLD
 GMTV.us@SD
-Galavision.us@EastHD
 Galavision.us@West
+Galavision.us@WestHD
 GalvestonCountyTV.us@SD
 GanjeHozourTV.us@SD
 GenesisScienceNetwork.us@SD
@@ -453,7 +456,7 @@ HTV2HoustonTelevision.us@SD
 HappyKids.us@SD
 HarmonyGospelMusicTV.us@SD
 HarvestUSA.in@SD
-Heartland.us@Web
+Heartland.us@Eastern
 HighVisionTV.us@SD
 HillsboroughTV.us@SD
 HisGloryTV.us@SD
@@ -519,7 +522,6 @@ LBCInternational.lb@SD
 LGTV.us@SD
 LLBNHisLight.us@SD
 LLBNHisWord.us@SD
-LLBNTVArabic.us@SD
 LLBNTVChinese.us@SD
 LLBNTVKorean.us@SD
 LLBNTVLatino.us@SD
@@ -571,6 +573,7 @@ MRVTVChannel45.us@SD
 MSTV.us@SD
 MTC.us@SD
 MTVFlowLatino.us@SD
+MTVLive.us@SD
 MaEzerSemayTV.us@SD
 MaawjTV.af@SD
 MadDogandMerrill.us@SD
@@ -608,8 +611,8 @@ MuslimNetworkTV.us@SD
 NATTV.us@SD
 NBC.us@KJRHTV
 NBC.us@KNBC
-NBC.us@KNSD
 NBC.us@KNTV
+NBC.us@KOAATV
 NBC.us@KRISTV
 NBC.us@KSBY
 NBC.us@KSHBTV
@@ -656,6 +659,7 @@ News12PlusHudsonValley.us@HD
 News12PlusLongIsland.us@HD
 News12PlusNewJersey.us@HD
 News12PlusNewYork.us@HD
+Newsmax2.us@KPVMLD
 NewsmaxSpanish.us@SD
 NewsoftheWorld.us@Arabic
 NewsoftheWorld.us@Spanish
@@ -663,7 +667,7 @@ NewsoftheWorld.us@USA
 Nickelodeonenespanol.us@SD
 NorCastWeather.us@HD
 Novelisima.us@SD
-OANPlus.us@KPVMLD
+OANPlus.us@SD
 OCNTV.us@SD
 Olelo49.us@SD
 Olelo53.us@SD
@@ -677,6 +681,7 @@ OrangeGovernmentAccessTV.us@SD
 OvercomersTV.us@SD
 PBCTVChannel20.us@SD
 PBCTapeshTV.us@SD
+PBS.us@East
 PBS.us@KETS
 PBS.us@KHET
 PBS.us@KMOSTV
@@ -763,7 +768,7 @@ RevryQueer.us@SD
 Ridiculousness.us@SD
 RightNowTV.us@SD
 Roar.us@KCWX
-Roar.us@KOKITV
+Roar.us@SD
 RockyHillChannel16.us@SD
 Runtime.us@SD
 SCCurrents.us@SD
@@ -786,7 +791,7 @@ SalemNewsChannel.us@SD
 SamsungWildlife.us@SD
 SanskarUSA.in@SD
 SchwabNetwork.us@SD
-ScientologyNetwork.us@KSCNTV
+ScientologyNetwork.us@SD
 ScientologyNetwork.us@WFTTTV
 ScottsdaleChannel11.us@SD
 ScreenDreams.us@SD
@@ -818,7 +823,7 @@ StarTrekVoyager.us@SD
 Starz.us@West
 StarzEncoreSpanish.us@East
 StingrayGreatestHolidayHits.us@SD
-StoryTelevision.us@WCIUTV
+StoryTelevision.us@KPVMLD
 StrykTV.us@HD
 SuperSimpleSongs.us@SD
 SupernaturalDrama.us@SD
@@ -831,12 +836,11 @@ TBNArmenia.us@SD
 TBNInspire.us@SD
 TBNPacific.us@SD
 TBNUkraine.us@SD
-TBS.us@West
-TCM.us@West
 TCT.us@SD
 TLNMediaChicago.us@SD
 TLNMediaSanFrancisco.us@SD
-TNT.us@East
+TNT.us@West
+TNTSports4.uk@SD
 TSTV.us@SD
 TUTV.us@SD
 TV4.us@SD
@@ -888,6 +892,7 @@ TelePam.us@SD
 TelemundoCorpusChristi.us@SD
 TemeculaTV.us@SD
 Tempe11.us@SD
+TennisChannel.us@SD
 TeveVidaNetwork.us@SD
 TheBurbankChannel.us@SD
 TheChatShowChannel.uk@SD
@@ -908,7 +913,7 @@ TimelessTV.us@SD
 TinTV.us@SD
 TomAndJerry.do@HD
 ToonTime.us@SD
-ToonamiAftermath.us@East
+ToonamiAftermath.us@West
 TopStoriesbyNewsy.us@SD
 Tosh0.us@SD
 ToughJobs.us@SD
@@ -927,8 +932,8 @@ UniversalPremiere.us@East
 UniversalReality.us@SD
 Univision.us@KMEXDT
 Univision.us@KUVNDT
+Univision.us@WGBODT
 Univision.us@WLTVDT
-Univision.us@WXTVDT
 Univision.us@West
 VBSTV.us@SD
 VCAT.us@SD
@@ -997,4 +1002,4 @@ ZarinTV.us@SD
 ZoomNews.us@SD
 iHolyfieldTV.us@WHPSCD
 theDoveTV.us@SD
-truTV.us@East
+truTV.us@West
